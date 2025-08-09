@@ -1,0 +1,4446 @@
+fileFormatVersion: 2
+guid: 0dffd1ba06afd0a449d7764b45cdde9b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8285126625278868757
+    second: Instructions-Clothes_0
+  - first:
+      213: 8359730537374329021
+    second: Instructions-Clothes_1
+  - first:
+      213: -8765239581494420482
+    second: Instructions-Clothes_2
+  - first:
+      213: 6959795882088701828
+    second: Instructions-Clothes_3
+  - first:
+      213: 922633438309160000
+    second: Instructions-Clothes_4
+  - first:
+      213: 515930141075757273
+    second: Instructions-Clothes_5
+  - first:
+      213: 7962354567206056531
+    second: Instructions-Clothes_6
+  - first:
+      213: 3798137900655835787
+    second: Instructions-Clothes_7
+  - first:
+      213: -1036911912836778610
+    second: Instructions-Clothes_8
+  - first:
+      213: -7747159395647748220
+    second: Instructions-Clothes_9
+  - first:
+      213: 7674560834571966387
+    second: Instructions-Clothes_10
+  - first:
+      213: 2704963204391338362
+    second: Instructions-Clothes_11
+  - first:
+      213: 3642119475005188488
+    second: Instructions-Clothes_12
+  - first:
+      213: 5880628519427586095
+    second: Instructions-Clothes_13
+  - first:
+      213: -1661885089137141038
+    second: Instructions-Clothes_14
+  - first:
+      213: 954162633736523684
+    second: Instructions-Clothes_15
+  - first:
+      213: 7555352245769648128
+    second: Instructions-Clothes_16
+  - first:
+      213: -2296523041568373588
+    second: Instructions-Clothes_17
+  - first:
+      213: 2062036346401437961
+    second: Instructions-Clothes_18
+  - first:
+      213: -5731118493683150187
+    second: Instructions-Clothes_19
+  - first:
+      213: -808076665660955978
+    second: Instructions-Clothes_20
+  - first:
+      213: -2226997269978575957
+    second: Instructions-Clothes_21
+  - first:
+      213: -846250590996635501
+    second: Instructions-Clothes_22
+  - first:
+      213: 1061297126981948005
+    second: Instructions-Clothes_23
+  - first:
+      213: -7071817488385471759
+    second: Instructions-Clothes_24
+  - first:
+      213: 3708762475461488687
+    second: Instructions-Clothes_25
+  - first:
+      213: -7432687156988958729
+    second: Instructions-Clothes_26
+  - first:
+      213: -8432634546237692561
+    second: Instructions-Clothes_27
+  - first:
+      213: -5856067816477725915
+    second: Instructions-Clothes_28
+  - first:
+      213: -5077772914008096650
+    second: Instructions-Clothes_29
+  - first:
+      213: -5285021470550040455
+    second: Instructions-Clothes_30
+  - first:
+      213: -9053737241298294299
+    second: Instructions-Clothes_31
+  - first:
+      213: 6853752556885747560
+    second: Instructions-Clothes_32
+  - first:
+      213: 4652571045612027566
+    second: Instructions-Clothes_33
+  - first:
+      213: 4636738122550805355
+    second: Instructions-Clothes_34
+  - first:
+      213: 8412056401387285383
+    second: Instructions-Clothes_35
+  - first:
+      213: 6599685405601925678
+    second: Instructions-Clothes_36
+  - first:
+      213: 2083727575562636539
+    second: Instructions-Clothes_37
+  - first:
+      213: 1366491364163887467
+    second: Instructions-Clothes_38
+  - first:
+      213: 1956368831587536237
+    second: Instructions-Clothes_39
+  - first:
+      213: -6432352776189947234
+    second: Instructions-Clothes_40
+  - first:
+      213: 458997788313072962
+    second: Instructions-Clothes_41
+  - first:
+      213: -5349046575212459150
+    second: Instructions-Clothes_42
+  - first:
+      213: 7067692569096816891
+    second: Instructions-Clothes_43
+  - first:
+      213: 1639204059495066413
+    second: Instructions-Clothes_44
+  - first:
+      213: -156391082576572387
+    second: Instructions-Clothes_45
+  - first:
+      213: 8779220157873492400
+    second: Instructions-Clothes_46
+  - first:
+      213: 6327233676867496575
+    second: Instructions-Clothes_47
+  - first:
+      213: 718487700168438472
+    second: Instructions-Clothes_48
+  - first:
+      213: 4241277217218689395
+    second: Instructions-Clothes_49
+  - first:
+      213: -8803005170034672043
+    second: Instructions-Clothes_50
+  - first:
+      213: 5550343837972632048
+    second: Instructions-Clothes_51
+  - first:
+      213: 7216728491065309834
+    second: Instructions-Clothes_52
+  - first:
+      213: -5422169251740070569
+    second: Instructions-Clothes_53
+  - first:
+      213: -4183561239211972058
+    second: Instructions-Clothes_54
+  - first:
+      213: -8161871482320207012
+    second: Instructions-Clothes_55
+  - first:
+      213: -7642267743612009946
+    second: Instructions-Clothes_56
+  - first:
+      213: -1985176059223694804
+    second: Instructions-Clothes_57
+  - first:
+      213: 3144622306558820024
+    second: Instructions-Clothes_58
+  - first:
+      213: 5379676138088651286
+    second: Instructions-Clothes_59
+  - first:
+      213: 8484943917465278724
+    second: Instructions-Clothes_60
+  - first:
+      213: -7452571622342669749
+    second: Instructions-Clothes_61
+  - first:
+      213: 1218915897279233445
+    second: Instructions-Clothes_62
+  - first:
+      213: -54174517250244520
+    second: Instructions-Clothes_63
+  - first:
+      213: 5664715615664008953
+    second: Instructions-Clothes_64
+  - first:
+      213: 4174139548485326908
+    second: Instructions-Clothes_65
+  - first:
+      213: -8295557414115144605
+    second: Instructions-Clothes_66
+  - first:
+      213: 3959423083069889095
+    second: Instructions-Clothes_67
+  - first:
+      213: 6363081110621746809
+    second: Instructions-Clothes_68
+  - first:
+      213: -6820057576158942308
+    second: Instructions-Clothes_69
+  - first:
+      213: 1825236725391852853
+    second: Instructions-Clothes_70
+  - first:
+      213: -1441836409679703103
+    second: Instructions-Clothes_71
+  - first:
+      213: 7263982911930945746
+    second: Instructions-Clothes_72
+  - first:
+      213: 3735524039164789183
+    second: Instructions-Clothes_73
+  - first:
+      213: -6475764037333814117
+    second: Instructions-Clothes_74
+  - first:
+      213: 6595522866050968261
+    second: Instructions-Clothes_75
+  - first:
+      213: 7880459909702986027
+    second: Instructions-Clothes_76
+  - first:
+      213: -6509686673922958241
+    second: Instructions-Clothes_77
+  - first:
+      213: -5887663182234905848
+    second: Instructions-Clothes_78
+  - first:
+      213: 9141308920010784638
+    second: Instructions-Clothes_79
+  - first:
+      213: 3621215155238176835
+    second: Instructions-Clothes_80
+  - first:
+      213: -7495309315106075610
+    second: Instructions-Clothes_81
+  - first:
+      213: 273772851431644766
+    second: Instructions-Clothes_82
+  - first:
+      213: -257113246849707956
+    second: Instructions-Clothes_83
+  - first:
+      213: -3826810299124322950
+    second: Instructions-Clothes_84
+  - first:
+      213: -7672458542814610794
+    second: Instructions-Clothes_85
+  - first:
+      213: -2368374511352379971
+    second: Instructions-Clothes_86
+  - first:
+      213: 7502346389906575088
+    second: Instructions-Clothes_87
+  - first:
+      213: 7053265850290120811
+    second: Instructions-Clothes_88
+  - first:
+      213: -8536548954706250864
+    second: Instructions-Clothes_89
+  - first:
+      213: -491581405044920381
+    second: Instructions-Clothes_90
+  - first:
+      213: -960617282110520772
+    second: Instructions-Clothes_91
+  - first:
+      213: -7809279188401082672
+    second: Instructions-Clothes_92
+  - first:
+      213: -7450841838592464104
+    second: Instructions-Clothes_93
+  - first:
+      213: 1158601582297222915
+    second: Instructions-Clothes_94
+  - first:
+      213: -1959329866834750037
+    second: Instructions-Clothes_95
+  - first:
+      213: 8854140030282340493
+    second: Instructions-Clothes_96
+  - first:
+      213: 22449122961898261
+    second: Instructions-Clothes_97
+  - first:
+      213: -6191123693794630047
+    second: Instructions-Clothes_98
+  - first:
+      213: 4606949922386338246
+    second: Instructions-Clothes_99
+  - first:
+      213: 8975961342331775299
+    second: Instructions-Clothes_100
+  - first:
+      213: -4589580956293974800
+    second: Instructions-Clothes_101
+  - first:
+      213: -9186670861614281406
+    second: Instructions-Clothes_102
+  - first:
+      213: -1805400904863915941
+    second: Instructions-Clothes_103
+  - first:
+      213: 8183621604528164636
+    second: Instructions-Clothes_104
+  - first:
+      213: -8205299583002595267
+    second: Instructions-Clothes_105
+  - first:
+      213: -7807473741687952820
+    second: Instructions-Clothes_106
+  - first:
+      213: -8040539241663029855
+    second: Instructions-Clothes_107
+  - first:
+      213: -4571625380339185192
+    second: Instructions-Clothes_108
+  - first:
+      213: -5306294512014764907
+    second: Instructions-Clothes_109
+  - first:
+      213: 7973411417956487437
+    second: Instructions-Clothes_110
+  - first:
+      213: 3011046115835156978
+    second: Instructions-Clothes_111
+  - first:
+      213: -4446766975368697528
+    second: Instructions-Clothes_112
+  - first:
+      213: -6566334845391753751
+    second: Instructions-Clothes_113
+  - first:
+      213: -1171366491687454941
+    second: Instructions-Clothes_114
+  - first:
+      213: -4136260411177691502
+    second: Instructions-Clothes_115
+  - first:
+      213: -625496071356799954
+    second: Instructions-Clothes_116
+  - first:
+      213: -4156102237928712086
+    second: Instructions-Clothes_117
+  - first:
+      213: -1207655505939785812
+    second: Instructions-Clothes_118
+  - first:
+      213: -3155331304853472001
+    second: Instructions-Clothes_119
+  - first:
+      213: 6510146662408683617
+    second: Instructions-Clothes_120
+  - first:
+      213: 3574018075532607791
+    second: Instructions-Clothes_121
+  - first:
+      213: -7428926034507034504
+    second: Instructions-Clothes_122
+  - first:
+      213: 4647996591196906654
+    second: Instructions-Clothes_123
+  - first:
+      213: 6718472703940576744
+    second: Instructions-Clothes_124
+  - first:
+      213: 2663036002320341869
+    second: Instructions-Clothes_125
+  - first:
+      213: -3037390118426132102
+    second: Instructions-Clothes_126
+  - first:
+      213: -4653543143922569350
+    second: Instructions-Clothes_127
+  - first:
+      213: -2752146641498192268
+    second: Instructions-Clothes_128
+  - first:
+      213: -4133905504901236160
+    second: Instructions-Clothes_129
+  - first:
+      213: 7276246818255524948
+    second: Instructions-Clothes_130
+  - first:
+      213: -5049800109450152183
+    second: Instructions-Clothes_131
+  - first:
+      213: 5962850484118712503
+    second: Instructions-Clothes_132
+  - first:
+      213: 4371135001206741944
+    second: Instructions-Clothes_133
+  - first:
+      213: -3835578750708378457
+    second: Instructions-Clothes_134
+  - first:
+      213: 6912014260592363044
+    second: Instructions-Clothes_135
+  - first:
+      213: -2085972634062139061
+    second: Instructions-Clothes_136
+  - first:
+      213: 3538618331708125315
+    second: Instructions-Clothes_137
+  - first:
+      213: -4591344786273004852
+    second: Instructions-Clothes_138
+  - first:
+      213: -3960141689619710365
+    second: Instructions-Clothes_139
+  - first:
+      213: 6151924565564263540
+    second: Instructions-Clothes_140
+  - first:
+      213: 2905594787379275708
+    second: Instructions-Clothes_141
+  - first:
+      213: -8836024672013379189
+    second: Instructions-Clothes_142
+  - first:
+      213: -2810914208109485704
+    second: Instructions-Clothes_143
+  - first:
+      213: 3103661317455143586
+    second: Instructions-Clothes_144
+  - first:
+      213: -6950663283113418722
+    second: Instructions-Clothes_145
+  - first:
+      213: -5749796779212062650
+    second: Instructions-Clothes_146
+  - first:
+      213: 7202985808624322614
+    second: Instructions-Clothes_147
+  - first:
+      213: 6604569250752586692
+    second: Instructions-Clothes_148
+  - first:
+      213: 7670018065240277798
+    second: Instructions-Clothes_149
+  - first:
+      213: 3505982985732505667
+    second: Instructions-Clothes_150
+  - first:
+      213: -7556186940884405924
+    second: Instructions-Clothes_151
+  - first:
+      213: -5384316021183976291
+    second: Instructions-Clothes_152
+  - first:
+      213: 6449131091051158153
+    second: Instructions-Clothes_153
+  - first:
+      213: -3420829791316559305
+    second: Instructions-Clothes_154
+  - first:
+      213: -6214062939939349318
+    second: Instructions-Clothes_155
+  - first:
+      213: -6366910624060252910
+    second: Instructions-Clothes_156
+  - first:
+      213: 173003547897345879
+    second: Instructions-Clothes_157
+  - first:
+      213: 3984217045840132269
+    second: Instructions-Clothes_158
+  - first:
+      213: 519305817792297198
+    second: Instructions-Clothes_159
+  - first:
+      213: -4330447618874029676
+    second: Instructions-Clothes_160
+  - first:
+      213: -5991796189019765270
+    second: Instructions-Clothes_161
+  - first:
+      213: 6259869844241101545
+    second: Instructions-Clothes_162
+  - first:
+      213: -5234374108849135745
+    second: Instructions-Clothes_163
+  - first:
+      213: -8436478779104655817
+    second: Instructions-Clothes_164
+  - first:
+      213: -5341458631751439348
+    second: Instructions-Clothes_165
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Instructions-Clothes_0
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 1012
+        width: 15
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be24f151b31550d80800000000000000
+      internalID: -8285126625278868757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_1
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 995
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8ae2ac1aab30470800000000000000
+      internalID: 8359730537374329021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_2
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 995
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbd4d57a0d9b5680800000000000000
+      internalID: -8765239581494420482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_3
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 994
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f9f1dea79269060800000000000000
+      internalID: 6959795882088701828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_4
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 995
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044905c493addcc00800000000000000
+      internalID: 922633438309160000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_5
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 995
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8dcb3dab3f82700800000000000000
+      internalID: 515930141075757273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_6
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 995
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352b602ea47ff7e60800000000000000
+      internalID: 7962354567206056531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_7
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 979
+        width: 15
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8af9881c42b5b430800000000000000
+      internalID: 3798137900655835787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_8
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 995
+        width: 19
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e853efbeb162c91f0800000000000000
+      internalID: -1036911912836778610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_9
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 995
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487061c639f8c7490800000000000000
+      internalID: -7747159395647748220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_10
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 995
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b799cfda64818a60800000000000000
+      internalID: 7674560834571966387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_11
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 994
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a718f30f3b5f98520800000000000000
+      internalID: 2704963204391338362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_12
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 995
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8896731ad586b8230800000000000000
+      internalID: 3642119475005188488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_13
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 995
+        width: 19
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2833844b703c9150800000000000000
+      internalID: 5880628519427586095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_14
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 995
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da5674015ccfe8e0800000000000000
+      internalID: -1661885089137141038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_15
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 995
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af01d92cdddd3d00800000000000000
+      internalID: 954162633736523684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_16
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 995
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008bc0a66d00ad860800000000000000
+      internalID: 7555352245769648128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_17
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 994
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca441d0167c1120e0800000000000000
+      internalID: -2296523041568373588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_18
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 994
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909b335c123dd9c10800000000000000
+      internalID: 2062036346401437961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_19
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 871
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5921852481af670b0800000000000000
+      internalID: -5731118493683150187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_20
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 890
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b22fffcd8229c4f0800000000000000
+      internalID: -808076665660955978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_21
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 890
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab892738cd1811e0800000000000000
+      internalID: -2226997269978575957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_22
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 870
+        width: 29
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3906ea432938144f0800000000000000
+      internalID: -846250590996635501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_23
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 871
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562d6ee2d1c7abe00800000000000000
+      internalID: 1061297126981948005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_24
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 871
+        width: 40
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa8360667bdbdd90800000000000000
+      internalID: -7071817488385471759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_25
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 890
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f203e2252db287330800000000000000
+      internalID: 3708762475461488687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_26
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 870
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7a019296ac9d890800000000000000
+      internalID: -7432687156988958729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_27
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 871
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65a0d6ee8349fa80800000000000000
+      internalID: -8432634546237692561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_28
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 871
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b6f3209511bbea0800000000000000
+      internalID: -5856067816477725915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_29
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 871
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670827a10702889b0800000000000000
+      internalID: -5077772914008096650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_30
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 890
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9706d8949f4d7a6b0800000000000000
+      internalID: -5285021470550040455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_31
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 871
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9a0b2a2f9aa5280800000000000000
+      internalID: -9053737241298294299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_32
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 871
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867a99343ab6d1f50800000000000000
+      internalID: 6853752556885747560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_33
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 871
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaef8f137b0419040800000000000000
+      internalID: 4652571045612027566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_34
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 871
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63072781c0095040800000000000000
+      internalID: 4636738122550805355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_35
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 871
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b6d336ab0adb470800000000000000
+      internalID: 8412056401387285383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_36
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 871
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a8b36e8eac69b50800000000000000
+      internalID: 6599685405601925678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_37
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 871
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcc81e9033eaec10800000000000000
+      internalID: 2083727575562636539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_38
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 871
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61a0add7a0c6f210800000000000000
+      internalID: 1366491364163887467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_39
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 870
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6dcb68461b662b10800000000000000
+      internalID: 1956368831587536237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_40
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 871
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e925339ea31bbb6a0800000000000000
+      internalID: -6432352776189947234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_41
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 871
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 245371d7e00be5600800000000000000
+      internalID: 458997788313072962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_42
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 871
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b0175fa7e54c5b0800000000000000
+      internalID: -5349046575212459150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_43
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 871
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf80fa202fc751260800000000000000
+      internalID: 7067692569096816891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_44
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 871
+        width: 40
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2be490486f9fb610800000000000000
+      internalID: 1639204059495066413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_45
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 870
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d101cf4932364ddf0800000000000000
+      internalID: -156391082576572387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_46
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 871
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b19ff2283e06d970800000000000000
+      internalID: 8779220157873492400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_47
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 871
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a63988189dec750800000000000000
+      internalID: 6327233676867496575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_48
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 871
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2f600b1c498f900800000000000000
+      internalID: 718487700168438472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_49
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 871
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379f646682b0cda30800000000000000
+      internalID: 4241277217218689395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_50
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 855
+        width: 11
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ef72c207175d580800000000000000
+      internalID: -8803005170034672043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_51
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 870
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f113ab4058c60d40800000000000000
+      internalID: 5550343837972632048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_52
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 871
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a7366a358f62460800000000000000
+      internalID: 7216728491065309834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_53
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 871
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dccfd1bc590c4b0800000000000000
+      internalID: -5422169251740070569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_54
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 890
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a6da8e73101f5c0800000000000000
+      internalID: -4183561239211972058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_55
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 871
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53c9e951253bbe80800000000000000
+      internalID: -8161871482320207012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_56
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 870
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62284974af531f590800000000000000
+      internalID: -7642267743612009946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_57
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 870
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22ac5d54ec3374e0800000000000000
+      internalID: -1985176059223694804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_58
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 860
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be353fa351f3ab20800000000000000
+      internalID: 3144622306558820024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_59
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 746
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a5b61e1f278aa40800000000000000
+      internalID: 5379676138088651286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_60
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 766
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40911aba98390c570800000000000000
+      internalID: 8484943917465278724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_61
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 746
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4acb1b4895239890800000000000000
+      internalID: -7452571622342669749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_62
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 746
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adb76cec857ae010800000000000000
+      internalID: 1218915897279233445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_63
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 747
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850cb6740988f3ff0800000000000000
+      internalID: -54174517250244520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_64
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 747
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fee249e6dc1d9e40800000000000000
+      internalID: 5664715615664008953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_65
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 747
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c389066cdc58de930800000000000000
+      internalID: 4174139548485326908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_66
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 747
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c0fcdcb7240ec80800000000000000
+      internalID: -8295557414115144605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_67
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 746
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74adcdde052b2f630800000000000000
+      internalID: 3959423083069889095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_68
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 747
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9767b9b9e843e4850800000000000000
+      internalID: 6363081110621746809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_69
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 747
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ba559c4c94a51a0800000000000000
+      internalID: -6820057576158942308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_70
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 747
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5358af7912b845910800000000000000
+      internalID: 1825236725391852853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_71
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 747
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c311d0bc619dfbe0800000000000000
+      internalID: -1441836409679703103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_72
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 747
+        width: 40
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0d620e8f9dec460800000000000000
+      internalID: 7263982911930945746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_73
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 747
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1895c625f37d330800000000000000
+      internalID: 3735524039164789183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_74
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 766
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94f7790be67126a0800000000000000
+      internalID: -6475764037333814117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_75
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 747
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca2fe22a11088b50800000000000000
+      internalID: 6595522866050968261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_76
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 746
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29ad8019840d5d60800000000000000
+      internalID: 7880459909702986027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_77
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 747
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c5ab9b572f8a5a0800000000000000
+      internalID: -6509686673922958241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_78
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 747
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8031eb9a781da4ea0800000000000000
+      internalID: -5887663182234905848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_79
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 747
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f3a5fa7047cde70800000000000000
+      internalID: 9141308920010784638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_80
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 747
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3488b376ff3214230800000000000000
+      internalID: 3621215155238176835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_81
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 745
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c0d67c3ef4bf790800000000000000
+      internalID: -7495309315106075610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_82
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 747
+        width: 19
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e9ab635f2acc300800000000000000
+      internalID: 273772851431644766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_83
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 747
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40d97e3ddc8e6cf0800000000000000
+      internalID: -257113246849707956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_84
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 746
+        width: 26
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d63e9ee4074eac0800000000000000
+      internalID: -3826810299124322950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_85
+      rect:
+        serializedVersion: 2
+        x: 1506
+        y: 766
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69abf911b93f58590800000000000000
+      internalID: -7672458542814610794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_86
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 747
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db580cb1ee7d12fd0800000000000000
+      internalID: -2368374511352379971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_87
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 766
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fec050ea40bd1860800000000000000
+      internalID: 7502346389906575088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_88
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 747
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68afe8cbeb32e160800000000000000
+      internalID: 7053265850290120811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_89
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 747
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093700b44f5188980800000000000000
+      internalID: -8536548954706250864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_90
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 747
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf2c1e015d8d29f0800000000000000
+      internalID: -491581405044920381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_91
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 747
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3283b6eba33ba2f0800000000000000
+      internalID: -960617282110520772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_92
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 654
+        width: 10
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dea08714fddf9390800000000000000
+      internalID: -7809279188401082672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_93
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 639
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81be315f2da499890800000000000000
+      internalID: -7450841838592464104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_94
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 639
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f0805200e241010800000000000000
+      internalID: 1158601582297222915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_95
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 638
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba55089fddf0fc4e0800000000000000
+      internalID: -1959329866834750037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_96
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 639
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d889b80427930ea70800000000000000
+      internalID: 8854140030282340493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_97
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 1281
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bb9afbb51cf4000800000000000000
+      internalID: 22449122961898261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_98
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 639
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166edde6dc5b41aa0800000000000000
+      internalID: -6191123693794630047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_99
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 638
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1e9d5bb8c2fef30800000000000000
+      internalID: 4606949922386338246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_100
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 458
+        width: 151
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349e25fb845019c70800000000000000
+      internalID: 8975961342331775299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_101
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 458
+        width: 151
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f43338df688e40c0800000000000000
+      internalID: -4589580956293974800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_102
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 375
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d8c014683628080800000000000000
+      internalID: -9186670861614281406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_103
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 394
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50ea64417de1f6e0800000000000000
+      internalID: -1805400904863915941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_104
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 375
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f0d1a9d70129170800000000000000
+      internalID: 8183621604528164636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_105
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 375
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d303877b08be02e80800000000000000
+      internalID: -8205299583002595267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_106
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 374
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4aef796ff746a390800000000000000
+      internalID: -7807473741687952820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_107
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 375
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad161a09244a6090800000000000000
+      internalID: -8040539241663029855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_108
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 359
+        width: 11
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d909b620f25e80c0800000000000000
+      internalID: -4571625380339185192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_109
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 375
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59451c951414c56b0800000000000000
+      internalID: -5306294512014764907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_110
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 375
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01175f807f37ae60800000000000000
+      internalID: 7973411417956487437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_111
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 374
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f99ca83d7269c920800000000000000
+      internalID: 3011046115835156978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_112
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 375
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849e532fef8e942c0800000000000000
+      internalID: -4446766975368697528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_113
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 394
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eda7208f31bfd4a0800000000000000
+      internalID: -6566334845391753751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_114
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 374
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3277c29c1687ebfe0800000000000000
+      internalID: -1171366491687454941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_115
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 375
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2961e35221d0996c0800000000000000
+      internalID: -4136260411177691502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_116
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 375
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24206a13aac157f0800000000000000
+      internalID: -625496071356799954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_117
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 394
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a689d0ad80f8256c0800000000000000
+      internalID: -4156102237928712086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_118
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 375
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca71a6d37bb8d3fe0800000000000000
+      internalID: -1207655505939785812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_119
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 374
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcf98955e20634d0800000000000000
+      internalID: -3155331304853472001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_120
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 375
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1608090b5efa85a50800000000000000
+      internalID: 6510146662408683617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_121
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 375
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2142f4f086799130800000000000000
+      internalID: 3574018075532607791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_122
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 374
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8709e8ab12727e890800000000000000
+      internalID: -7428926034507034504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_123
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 374
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94a4870640018040800000000000000
+      internalID: 4647996591196906654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_124
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 375
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e54987045fcc3d50800000000000000
+      internalID: 6718472703940576744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_125
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 375
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b516e722105f420800000000000000
+      internalID: 2663036002320341869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_126
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 394
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71cde2b7c509d5d0800000000000000
+      internalID: -3037390118426132102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_127
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 375
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f6a878a2b4b6fb0800000000000000
+      internalID: -4653543143922569350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_128
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 374
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47647b706396ec9d0800000000000000
+      internalID: -2752146641498192268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_129
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 375
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a745d78da61a6c0800000000000000
+      internalID: -4133905504901236160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_130
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 375
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454df241eeb6af460800000000000000
+      internalID: 7276246818255524948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_131
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 374
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907be713e818be9b0800000000000000
+      internalID: -5049800109450152183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_132
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 374
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b079aa3cec40c250800000000000000
+      internalID: 5962850484118712503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_133
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 375
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb5434df1469ac30800000000000000
+      internalID: 4371135001206741944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_134
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 394
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a49dffa27945cac0800000000000000
+      internalID: -3835578750708378457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_135
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 375
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426ca0d39586cef50800000000000000
+      internalID: 6912014260592363044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_136
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 374
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b415a87f0f22d03e0800000000000000
+      internalID: -2085972634062139061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_137
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 374
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380f521df92bb1130800000000000000
+      internalID: 3538618331708125315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_138
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 374
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc21bdc2e344840c0800000000000000
+      internalID: -4591344786273004852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_139
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 267
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e70027d10ca09c0800000000000000
+      internalID: -3960141689619710365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_140
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 267
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c057f4cc6006550800000000000000
+      internalID: 6151924565564263540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_141
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 267
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7e7fa801fb25820800000000000000
+      internalID: 2905594787379275708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_142
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 251
+        width: 15
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b891e064062206580800000000000000
+      internalID: -8836024672013379189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_143
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 267
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871298bab60adf8d0800000000000000
+      internalID: -2810914208109485704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_144
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 286
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2e80a368b621b20800000000000000
+      internalID: 3103661317455143586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_145
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 267
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10aca8f1984a8f90800000000000000
+      internalID: -6950663283113418722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_146
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 267
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64041640b4e9430b0800000000000000
+      internalID: -5749796779212062650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_147
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 267
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6388b3d0e6526f360800000000000000
+      internalID: 7202985808624322614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_148
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 266
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c36395bdb428ab50800000000000000
+      internalID: 6604569250752586692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_149
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 267
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623c977fac0617a60800000000000000
+      internalID: 7670018065240277798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_150
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 266
+        width: 28
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340462533f0c7a030800000000000000
+      internalID: 3505982985732505667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_151
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 286
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51b32cf208032790800000000000000
+      internalID: -7556186940884405924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_152
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 266
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c62e62b111745b0800000000000000
+      internalID: -5384316021183976291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_153
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 267
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a1800fe8aef7950800000000000000
+      internalID: 6449131091051158153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_154
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 267
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ab08bdd65c680d0800000000000000
+      internalID: -3420829791316559305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_155
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 266
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abcdefcfda633c9a0800000000000000
+      internalID: -6214062939939349318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_156
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 266
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d5a30558034a7a0800000000000000
+      internalID: -6366910624060252910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_157
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 266
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757bd496fc1a66200800000000000000
+      internalID: 173003547897345879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_158
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 160
+        width: 15
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da87b5d3b48ca4730800000000000000
+      internalID: 3984217045840132269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_159
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 143
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8bd4fc3e1f43700800000000000000
+      internalID: 519305817792297198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_160
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 143
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499c39695d827e3c0800000000000000
+      internalID: -4330447618874029676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_161
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 143
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae500faac1dd8dca0800000000000000
+      internalID: -5991796189019765270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_162
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 143
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2bb2605768fd650800000000000000
+      internalID: 6259869844241101545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_163
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 143
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f9b8c1b74cb57b0800000000000000
+      internalID: -5234374108849135745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_164
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 143
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7368850bf3b9bea80800000000000000
+      internalID: -8436478779104655817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Clothes_165
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 142
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ce208bca35fd5b0800000000000000
+      internalID: -5341458631751439348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e04ad22da05eb134aa8cea6d47e2839d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Instructions-Clothes_0: -8285126625278868757
+      Instructions-Clothes_1: 8359730537374329021
+      Instructions-Clothes_10: 7674560834571966387
+      Instructions-Clothes_100: 8975961342331775299
+      Instructions-Clothes_101: -4589580956293974800
+      Instructions-Clothes_102: -9186670861614281406
+      Instructions-Clothes_103: -1805400904863915941
+      Instructions-Clothes_104: 8183621604528164636
+      Instructions-Clothes_105: -8205299583002595267
+      Instructions-Clothes_106: -7807473741687952820
+      Instructions-Clothes_107: -8040539241663029855
+      Instructions-Clothes_108: -4571625380339185192
+      Instructions-Clothes_109: -5306294512014764907
+      Instructions-Clothes_11: 2704963204391338362
+      Instructions-Clothes_110: 7973411417956487437
+      Instructions-Clothes_111: 3011046115835156978
+      Instructions-Clothes_112: -4446766975368697528
+      Instructions-Clothes_113: -6566334845391753751
+      Instructions-Clothes_114: -1171366491687454941
+      Instructions-Clothes_115: -4136260411177691502
+      Instructions-Clothes_116: -625496071356799954
+      Instructions-Clothes_117: -4156102237928712086
+      Instructions-Clothes_118: -1207655505939785812
+      Instructions-Clothes_119: -3155331304853472001
+      Instructions-Clothes_12: 3642119475005188488
+      Instructions-Clothes_120: 6510146662408683617
+      Instructions-Clothes_121: 3574018075532607791
+      Instructions-Clothes_122: -7428926034507034504
+      Instructions-Clothes_123: 4647996591196906654
+      Instructions-Clothes_124: 6718472703940576744
+      Instructions-Clothes_125: 2663036002320341869
+      Instructions-Clothes_126: -3037390118426132102
+      Instructions-Clothes_127: -4653543143922569350
+      Instructions-Clothes_128: -2752146641498192268
+      Instructions-Clothes_129: -4133905504901236160
+      Instructions-Clothes_13: 5880628519427586095
+      Instructions-Clothes_130: 7276246818255524948
+      Instructions-Clothes_131: -5049800109450152183
+      Instructions-Clothes_132: 5962850484118712503
+      Instructions-Clothes_133: 4371135001206741944
+      Instructions-Clothes_134: -3835578750708378457
+      Instructions-Clothes_135: 6912014260592363044
+      Instructions-Clothes_136: -2085972634062139061
+      Instructions-Clothes_137: 3538618331708125315
+      Instructions-Clothes_138: -4591344786273004852
+      Instructions-Clothes_139: -3960141689619710365
+      Instructions-Clothes_14: -1661885089137141038
+      Instructions-Clothes_140: 6151924565564263540
+      Instructions-Clothes_141: 2905594787379275708
+      Instructions-Clothes_142: -8836024672013379189
+      Instructions-Clothes_143: -2810914208109485704
+      Instructions-Clothes_144: 3103661317455143586
+      Instructions-Clothes_145: -6950663283113418722
+      Instructions-Clothes_146: -5749796779212062650
+      Instructions-Clothes_147: 7202985808624322614
+      Instructions-Clothes_148: 6604569250752586692
+      Instructions-Clothes_149: 7670018065240277798
+      Instructions-Clothes_15: 954162633736523684
+      Instructions-Clothes_150: 3505982985732505667
+      Instructions-Clothes_151: -7556186940884405924
+      Instructions-Clothes_152: -5384316021183976291
+      Instructions-Clothes_153: 6449131091051158153
+      Instructions-Clothes_154: -3420829791316559305
+      Instructions-Clothes_155: -6214062939939349318
+      Instructions-Clothes_156: -6366910624060252910
+      Instructions-Clothes_157: 173003547897345879
+      Instructions-Clothes_158: 3984217045840132269
+      Instructions-Clothes_159: 519305817792297198
+      Instructions-Clothes_16: 7555352245769648128
+      Instructions-Clothes_160: -4330447618874029676
+      Instructions-Clothes_161: -5991796189019765270
+      Instructions-Clothes_162: 6259869844241101545
+      Instructions-Clothes_163: -5234374108849135745
+      Instructions-Clothes_164: -8436478779104655817
+      Instructions-Clothes_165: -5341458631751439348
+      Instructions-Clothes_17: -2296523041568373588
+      Instructions-Clothes_18: 2062036346401437961
+      Instructions-Clothes_19: -5731118493683150187
+      Instructions-Clothes_2: -8765239581494420482
+      Instructions-Clothes_20: -808076665660955978
+      Instructions-Clothes_21: -2226997269978575957
+      Instructions-Clothes_22: -846250590996635501
+      Instructions-Clothes_23: 1061297126981948005
+      Instructions-Clothes_24: -7071817488385471759
+      Instructions-Clothes_25: 3708762475461488687
+      Instructions-Clothes_26: -7432687156988958729
+      Instructions-Clothes_27: -8432634546237692561
+      Instructions-Clothes_28: -5856067816477725915
+      Instructions-Clothes_29: -5077772914008096650
+      Instructions-Clothes_3: 6959795882088701828
+      Instructions-Clothes_30: -5285021470550040455
+      Instructions-Clothes_31: -9053737241298294299
+      Instructions-Clothes_32: 6853752556885747560
+      Instructions-Clothes_33: 4652571045612027566
+      Instructions-Clothes_34: 4636738122550805355
+      Instructions-Clothes_35: 8412056401387285383
+      Instructions-Clothes_36: 6599685405601925678
+      Instructions-Clothes_37: 2083727575562636539
+      Instructions-Clothes_38: 1366491364163887467
+      Instructions-Clothes_39: 1956368831587536237
+      Instructions-Clothes_4: 922633438309160000
+      Instructions-Clothes_40: -6432352776189947234
+      Instructions-Clothes_41: 458997788313072962
+      Instructions-Clothes_42: -5349046575212459150
+      Instructions-Clothes_43: 7067692569096816891
+      Instructions-Clothes_44: 1639204059495066413
+      Instructions-Clothes_45: -156391082576572387
+      Instructions-Clothes_46: 8779220157873492400
+      Instructions-Clothes_47: 6327233676867496575
+      Instructions-Clothes_48: 718487700168438472
+      Instructions-Clothes_49: 4241277217218689395
+      Instructions-Clothes_5: 515930141075757273
+      Instructions-Clothes_50: -8803005170034672043
+      Instructions-Clothes_51: 5550343837972632048
+      Instructions-Clothes_52: 7216728491065309834
+      Instructions-Clothes_53: -5422169251740070569
+      Instructions-Clothes_54: -4183561239211972058
+      Instructions-Clothes_55: -8161871482320207012
+      Instructions-Clothes_56: -7642267743612009946
+      Instructions-Clothes_57: -1985176059223694804
+      Instructions-Clothes_58: 3144622306558820024
+      Instructions-Clothes_59: 5379676138088651286
+      Instructions-Clothes_6: 7962354567206056531
+      Instructions-Clothes_60: 8484943917465278724
+      Instructions-Clothes_61: -7452571622342669749
+      Instructions-Clothes_62: 1218915897279233445
+      Instructions-Clothes_63: -54174517250244520
+      Instructions-Clothes_64: 5664715615664008953
+      Instructions-Clothes_65: 4174139548485326908
+      Instructions-Clothes_66: -8295557414115144605
+      Instructions-Clothes_67: 3959423083069889095
+      Instructions-Clothes_68: 6363081110621746809
+      Instructions-Clothes_69: -6820057576158942308
+      Instructions-Clothes_7: 3798137900655835787
+      Instructions-Clothes_70: 1825236725391852853
+      Instructions-Clothes_71: -1441836409679703103
+      Instructions-Clothes_72: 7263982911930945746
+      Instructions-Clothes_73: 3735524039164789183
+      Instructions-Clothes_74: -6475764037333814117
+      Instructions-Clothes_75: 6595522866050968261
+      Instructions-Clothes_76: 7880459909702986027
+      Instructions-Clothes_77: -6509686673922958241
+      Instructions-Clothes_78: -5887663182234905848
+      Instructions-Clothes_79: 9141308920010784638
+      Instructions-Clothes_8: -1036911912836778610
+      Instructions-Clothes_80: 3621215155238176835
+      Instructions-Clothes_81: -7495309315106075610
+      Instructions-Clothes_82: 273772851431644766
+      Instructions-Clothes_83: -257113246849707956
+      Instructions-Clothes_84: -3826810299124322950
+      Instructions-Clothes_85: -7672458542814610794
+      Instructions-Clothes_86: -2368374511352379971
+      Instructions-Clothes_87: 7502346389906575088
+      Instructions-Clothes_88: 7053265850290120811
+      Instructions-Clothes_89: -8536548954706250864
+      Instructions-Clothes_9: -7747159395647748220
+      Instructions-Clothes_90: -491581405044920381
+      Instructions-Clothes_91: -960617282110520772
+      Instructions-Clothes_92: -7809279188401082672
+      Instructions-Clothes_93: -7450841838592464104
+      Instructions-Clothes_94: 1158601582297222915
+      Instructions-Clothes_95: -1959329866834750037
+      Instructions-Clothes_96: 8854140030282340493
+      Instructions-Clothes_97: 22449122961898261
+      Instructions-Clothes_98: -6191123693794630047
+      Instructions-Clothes_99: 4606949922386338246
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

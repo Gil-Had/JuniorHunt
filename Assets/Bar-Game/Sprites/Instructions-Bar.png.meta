@@ -1,0 +1,3874 @@
+fileFormatVersion: 2
+guid: 92fe6c225abeb104d9843c661297b2ad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1878606577618065341
+    second: Instructions-Bar_0
+  - first:
+      213: 6811798500083075987
+    second: Instructions-Bar_1
+  - first:
+      213: -1153333400545951534
+    second: Instructions-Bar_2
+  - first:
+      213: -6530795711507819088
+    second: Instructions-Bar_3
+  - first:
+      213: 8314677427358026994
+    second: Instructions-Bar_4
+  - first:
+      213: 4158736828966670690
+    second: Instructions-Bar_5
+  - first:
+      213: 5964996206512245696
+    second: Instructions-Bar_6
+  - first:
+      213: 6382877895831074889
+    second: Instructions-Bar_7
+  - first:
+      213: -5035984524528739679
+    second: Instructions-Bar_8
+  - first:
+      213: -913318193480483220
+    second: Instructions-Bar_9
+  - first:
+      213: 118266114272735101
+    second: Instructions-Bar_10
+  - first:
+      213: -618029617125252319
+    second: Instructions-Bar_11
+  - first:
+      213: -3816395691264640726
+    second: Instructions-Bar_12
+  - first:
+      213: -2807134499320824479
+    second: Instructions-Bar_13
+  - first:
+      213: -3494901355279800497
+    second: Instructions-Bar_14
+  - first:
+      213: -758059608347035189
+    second: Instructions-Bar_15
+  - first:
+      213: 4167436271984085837
+    second: Instructions-Bar_16
+  - first:
+      213: 8834855655257044395
+    second: Instructions-Bar_17
+  - first:
+      213: 5476636481622929168
+    second: Instructions-Bar_18
+  - first:
+      213: 2026269690992652271
+    second: Instructions-Bar_19
+  - first:
+      213: 2387117926043422975
+    second: Instructions-Bar_20
+  - first:
+      213: -6160345330918486986
+    second: Instructions-Bar_21
+  - first:
+      213: -1642634586148916122
+    second: Instructions-Bar_22
+  - first:
+      213: -772782346254972251
+    second: Instructions-Bar_23
+  - first:
+      213: -2394428845098361358
+    second: Instructions-Bar_24
+  - first:
+      213: 3621829431886095404
+    second: Instructions-Bar_25
+  - first:
+      213: 1607741449130842468
+    second: Instructions-Bar_26
+  - first:
+      213: 6656823366123411023
+    second: Instructions-Bar_27
+  - first:
+      213: -1830821497722218749
+    second: Instructions-Bar_28
+  - first:
+      213: 6216641016064122932
+    second: Instructions-Bar_29
+  - first:
+      213: -4389096156092810617
+    second: Instructions-Bar_30
+  - first:
+      213: -7818081859373556667
+    second: Instructions-Bar_31
+  - first:
+      213: 855742423210088003
+    second: Instructions-Bar_32
+  - first:
+      213: -2359758517260959430
+    second: Instructions-Bar_33
+  - first:
+      213: 2518448122603650895
+    second: Instructions-Bar_34
+  - first:
+      213: 6945244916642646851
+    second: Instructions-Bar_35
+  - first:
+      213: 4150097658994362701
+    second: Instructions-Bar_36
+  - first:
+      213: -2453367764753914662
+    second: Instructions-Bar_37
+  - first:
+      213: 5268531267924050503
+    second: Instructions-Bar_38
+  - first:
+      213: 4911326858589510453
+    second: Instructions-Bar_39
+  - first:
+      213: 2771524301908607324
+    second: Instructions-Bar_40
+  - first:
+      213: -5941962098919694275
+    second: Instructions-Bar_41
+  - first:
+      213: 2402465036435657455
+    second: Instructions-Bar_42
+  - first:
+      213: 9008848955029280445
+    second: Instructions-Bar_43
+  - first:
+      213: -7465485467043642267
+    second: Instructions-Bar_44
+  - first:
+      213: -272291629602116683
+    second: Instructions-Bar_45
+  - first:
+      213: 2697266775343284643
+    second: Instructions-Bar_46
+  - first:
+      213: 1607092149001066663
+    second: Instructions-Bar_47
+  - first:
+      213: 2761293476170190945
+    second: Instructions-Bar_48
+  - first:
+      213: -5849308090468497860
+    second: Instructions-Bar_49
+  - first:
+      213: -2997328930473588375
+    second: Instructions-Bar_50
+  - first:
+      213: 4189171572354350283
+    second: Instructions-Bar_51
+  - first:
+      213: 14393763897680581
+    second: Instructions-Bar_52
+  - first:
+      213: -2943358097659022544
+    second: Instructions-Bar_53
+  - first:
+      213: 2753155936998191268
+    second: Instructions-Bar_54
+  - first:
+      213: 2285516546810846283
+    second: Instructions-Bar_55
+  - first:
+      213: 9147455964634581244
+    second: Instructions-Bar_56
+  - first:
+      213: -1120061432355687721
+    second: Instructions-Bar_57
+  - first:
+      213: 460466363413164258
+    second: Instructions-Bar_58
+  - first:
+      213: -6484326002082652402
+    second: Instructions-Bar_59
+  - first:
+      213: 6559573134795976526
+    second: Instructions-Bar_60
+  - first:
+      213: 8127666958852297055
+    second: Instructions-Bar_61
+  - first:
+      213: 4300369087446347219
+    second: Instructions-Bar_62
+  - first:
+      213: 1963685850315478029
+    second: Instructions-Bar_63
+  - first:
+      213: -7618466657281424943
+    second: Instructions-Bar_64
+  - first:
+      213: -6528487280419053856
+    second: Instructions-Bar_65
+  - first:
+      213: 4896532388825193643
+    second: Instructions-Bar_66
+  - first:
+      213: 8198287033371361213
+    second: Instructions-Bar_67
+  - first:
+      213: 8204603803591906138
+    second: Instructions-Bar_68
+  - first:
+      213: -4689994301084212250
+    second: Instructions-Bar_69
+  - first:
+      213: 2045249851227992534
+    second: Instructions-Bar_70
+  - first:
+      213: 2197675354819913562
+    second: Instructions-Bar_71
+  - first:
+      213: 5444757031968599970
+    second: Instructions-Bar_72
+  - first:
+      213: -7539587475822966755
+    second: Instructions-Bar_73
+  - first:
+      213: 6305849465110243101
+    second: Instructions-Bar_74
+  - first:
+      213: -3106177823581690086
+    second: Instructions-Bar_75
+  - first:
+      213: -1506071768117676142
+    second: Instructions-Bar_76
+  - first:
+      213: 3015079254731833698
+    second: Instructions-Bar_77
+  - first:
+      213: -9056774014455580405
+    second: Instructions-Bar_78
+  - first:
+      213: 8455462745281013768
+    second: Instructions-Bar_79
+  - first:
+      213: -5875389537918778990
+    second: Instructions-Bar_80
+  - first:
+      213: -6258226741710291997
+    second: Instructions-Bar_81
+  - first:
+      213: 2259017304358473229
+    second: Instructions-Bar_82
+  - first:
+      213: -6300063614439722698
+    second: Instructions-Bar_83
+  - first:
+      213: 6703221327983476074
+    second: Instructions-Bar_84
+  - first:
+      213: 3406473963225183615
+    second: Instructions-Bar_85
+  - first:
+      213: -6404578687264256733
+    second: Instructions-Bar_86
+  - first:
+      213: 2805741727589580490
+    second: Instructions-Bar_87
+  - first:
+      213: 9212288570215422731
+    second: Instructions-Bar_88
+  - first:
+      213: 3051702541903788173
+    second: Instructions-Bar_89
+  - first:
+      213: 8317708395191330513
+    second: Instructions-Bar_90
+  - first:
+      213: -1395785632266129148
+    second: Instructions-Bar_91
+  - first:
+      213: 4406821826639472108
+    second: Instructions-Bar_92
+  - first:
+      213: -4156652440113420427
+    second: Instructions-Bar_93
+  - first:
+      213: 6147658458358423373
+    second: Instructions-Bar_94
+  - first:
+      213: -7147017875927587767
+    second: Instructions-Bar_95
+  - first:
+      213: -4103600172391147519
+    second: Instructions-Bar_96
+  - first:
+      213: -4332339619643929330
+    second: Instructions-Bar_97
+  - first:
+      213: -8453507460050975896
+    second: Instructions-Bar_98
+  - first:
+      213: 292054290106494243
+    second: Instructions-Bar_99
+  - first:
+      213: -1536026955017948987
+    second: Instructions-Bar_100
+  - first:
+      213: 1482195094751775857
+    second: Instructions-Bar_101
+  - first:
+      213: -3698287072770777969
+    second: Instructions-Bar_102
+  - first:
+      213: -3801269978410275557
+    second: Instructions-Bar_103
+  - first:
+      213: -4185958256151246836
+    second: Instructions-Bar_104
+  - first:
+      213: -346998447758732460
+    second: Instructions-Bar_105
+  - first:
+      213: -3495697753922053331
+    second: Instructions-Bar_106
+  - first:
+      213: -6591085019275270876
+    second: Instructions-Bar_107
+  - first:
+      213: 1783191032919791023
+    second: Instructions-Bar_108
+  - first:
+      213: 8838089895828446301
+    second: Instructions-Bar_109
+  - first:
+      213: 375914171455483958
+    second: Instructions-Bar_110
+  - first:
+      213: 4725753978191271696
+    second: Instructions-Bar_111
+  - first:
+      213: 6454664512440410833
+    second: Instructions-Bar_112
+  - first:
+      213: -3685441867668637814
+    second: Instructions-Bar_113
+  - first:
+      213: -4058443496432672876
+    second: Instructions-Bar_114
+  - first:
+      213: -4472661808031778314
+    second: Instructions-Bar_115
+  - first:
+      213: -7085095892789193960
+    second: Instructions-Bar_116
+  - first:
+      213: 4435177961266760617
+    second: Instructions-Bar_117
+  - first:
+      213: -9185972387178959852
+    second: Instructions-Bar_118
+  - first:
+      213: 8547883694541128509
+    second: Instructions-Bar_119
+  - first:
+      213: 5801748536129739518
+    second: Instructions-Bar_120
+  - first:
+      213: 6193398074611338082
+    second: Instructions-Bar_121
+  - first:
+      213: 6248296906833978934
+    second: Instructions-Bar_122
+  - first:
+      213: 7131905119011319921
+    second: Instructions-Bar_123
+  - first:
+      213: -2526254772266135032
+    second: Instructions-Bar_124
+  - first:
+      213: 5870456722081287908
+    second: Instructions-Bar_125
+  - first:
+      213: -3658441494001835903
+    second: Instructions-Bar_126
+  - first:
+      213: 8643405060980994197
+    second: Instructions-Bar_127
+  - first:
+      213: -6439340946671808047
+    second: Instructions-Bar_128
+  - first:
+      213: 4299983182669172634
+    second: Instructions-Bar_129
+  - first:
+      213: 7008070691353897782
+    second: Instructions-Bar_130
+  - first:
+      213: 6516248601598360618
+    second: Instructions-Bar_131
+  - first:
+      213: -1799741115204566051
+    second: Instructions-Bar_132
+  - first:
+      213: 3312279298559765281
+    second: Instructions-Bar_133
+  - first:
+      213: -7055518899594156849
+    second: Instructions-Bar_134
+  - first:
+      213: 8472496458095375021
+    second: Instructions-Bar_135
+  - first:
+      213: -7422066580897804831
+    second: Instructions-Bar_136
+  - first:
+      213: 6716175327725383611
+    second: Instructions-Bar_137
+  - first:
+      213: -7331123453899503117
+    second: Instructions-Bar_138
+  - first:
+      213: -4564489888955883834
+    second: Instructions-Bar_139
+  - first:
+      213: 7178542807922419477
+    second: Instructions-Bar_140
+  - first:
+      213: -8319117921965946693
+    second: Instructions-Bar_141
+  - first:
+      213: 2076990572462182898
+    second: Instructions-Bar_142
+  - first:
+      213: 2141784313689947156
+    second: Instructions-Bar_143
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Instructions-Bar_0
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1012
+        width: 15
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348ec5c5549dde5e0800000000000000
+      internalID: -1878606577618065341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_1
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 995
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b8df635ae588e50800000000000000
+      internalID: 6811798500083075987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_2
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 995
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d08dd002698effe0800000000000000
+      internalID: -1153333400545951534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_3
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 995
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b59eeae6e3fd55a0800000000000000
+      internalID: -6530795711507819088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_4
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 994
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc42af211ba36370800000000000000
+      internalID: 8314677427358026994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_5
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 995
+        width: 19
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26194ecac1dc6b930800000000000000
+      internalID: 4158736828966670690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_6
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 994
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb07b7227ce7c250800000000000000
+      internalID: 5964996206512245696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_7
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 994
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94834b9d0a9849850800000000000000
+      internalID: 6382877895831074889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_8
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 994
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa9919b1c69c1ab0800000000000000
+      internalID: -5035984524528739679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_9
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 1014
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6eb1b621fd3353f0800000000000000
+      internalID: -913318193480483220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_10
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 994
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f2132876a24a100800000000000000
+      internalID: 118266114272735101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_11
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 995
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123249276515c67f0800000000000000
+      internalID: -618029617125252319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_12
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 995
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29f6d3c650790bc0800000000000000
+      internalID: -3816395691264640726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_13
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 994
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16dfc33bb0e0b09d0800000000000000
+      internalID: -2807134499320824479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_14
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 871
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f472481fbbd9f7fc0800000000000000
+      internalID: -3494901355279800497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_15
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 871
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc937e57dc4da75f0800000000000000
+      internalID: -758059608347035189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_16
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 871
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b80b79535b5d930800000000000000
+      internalID: 4167436271984085837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_17
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 871
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5727dc866bb9a70800000000000000
+      internalID: 8834855655257044395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_18
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 870
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f64131ddbe00c40800000000000000
+      internalID: 5476636481622929168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_19
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 855
+        width: 15
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefe1ce5c81ce1c10800000000000000
+      internalID: 2026269690992652271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_20
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 871
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff019c23b1fb02120800000000000000
+      internalID: 2387117926043422975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_21
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 890
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c0ed87f8e028aa0800000000000000
+      internalID: -6160345330918486986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_22
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 871
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664b2d40c803439e0800000000000000
+      internalID: -1642634586148916122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_23
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 871
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa87caec868645f0800000000000000
+      internalID: -772782346254972251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_24
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 871
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd96ffc6a745ced0800000000000000
+      internalID: -2394428845098361358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_25
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 871
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2420a4dda2534230800000000000000
+      internalID: 3621829431886095404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_26
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 890
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4699d1e6458df4610800000000000000
+      internalID: 1607741449130842468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_27
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 871
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f465e460599c16c50800000000000000
+      internalID: 6656823366123411023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_28
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 871
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3075e154c8d9796e0800000000000000
+      internalID: -1830821497722218749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_29
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 871
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43020a22112f54650800000000000000
+      internalID: 6216641016064122932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_30
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 871
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a3e0bec4cc613c0800000000000000
+      internalID: -4389096156092810617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_31
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 871
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c1d1b88f7908390800000000000000
+      internalID: -7818081859373556667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_32
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 870
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3465ba2333530eb00800000000000000
+      internalID: 855742423210088003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_33
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 871
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3145fe8124704fd0800000000000000
+      internalID: -2359758517260959430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_34
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 870
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f3a05693353f220800000000000000
+      internalID: 2518448122603650895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_35
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 871
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b82964477726060800000000000000
+      internalID: 6945244916642646851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_36
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 890
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d490a8b25db189930800000000000000
+      internalID: 4150097658994362701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_37
+      rect:
+        serializedVersion: 2
+        x: 1245
+        y: 870
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4e2763403e3fdd0800000000000000
+      internalID: -2453367764753914662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_38
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 871
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742c6a836459d1940800000000000000
+      internalID: 5268531267924050503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_39
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 871
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b101ea1c9882440800000000000000
+      internalID: 4911326858589510453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_40
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 890
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5100ad1bae667620800000000000000
+      internalID: 2771524301908607324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_41
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 871
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30ae01f3f8e98da0800000000000000
+      internalID: -5941962098919694275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_42
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 871
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe21b0ac835475120800000000000000
+      internalID: 2402465036435657455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_43
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 870
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db65ba7c46cd50d70800000000000000
+      internalID: 9008848955029280445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_44
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 871
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564c5058584456890800000000000000
+      internalID: -7465485467043642267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_45
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 871
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbe04e9430a83cf0800000000000000
+      internalID: -272291629602116683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_46
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 871
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1ccc867dd9e6520800000000000000
+      internalID: 2697266775343284643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_47
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 871
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a817867bc98d4610800000000000000
+      internalID: 1607092149001066663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_48
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 855
+        width: 11
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1605abf59c5125620800000000000000
+      internalID: 2761293476170190945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_49
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 871
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c368ecd584513dea0800000000000000
+      internalID: -5849308090468497860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_50
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 871
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969ce10e7395766d0800000000000000
+      internalID: -2997328930473588375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_51
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 870
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc7851995de22a30800000000000000
+      internalID: 4189171572354350283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_52
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 746
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c22a105d03233000800000000000000
+      internalID: 14393763897680581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_53
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 747
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033b34e97671727d0800000000000000
+      internalID: -2943358097659022544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_54
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 747
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0f804ecbc253620800000000000000
+      internalID: 2753155936998191268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_55
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 746
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c10fca039c7bf10800000000000000
+      internalID: 2285516546810846283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_56
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 747
+        width: 40
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8829a0cba42fe70800000000000000
+      internalID: 9147455964634581244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_57
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 747
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2f2d5cf0eb470f0800000000000000
+      internalID: -1120061432355687721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_58
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 747
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0f146c7b7e36600800000000000000
+      internalID: 460466363413164258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_59
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 747
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fd8064bdb0306a0800000000000000
+      internalID: -6484326002082652402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_60
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 747
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fa5b11309480b50800000000000000
+      internalID: 6559573134795976526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_61
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 746
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51121f69064bc070800000000000000
+      internalID: 8127666958852297055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_62
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 747
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd6f4496eafdab30800000000000000
+      internalID: 4300369087446347219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_63
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 747
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04d38670e9604b10800000000000000
+      internalID: 1963685850315478029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_64
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 746
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1459780f4c54690800000000000000
+      internalID: -7618466657281424943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_65
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 747
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee57f968672665a0800000000000000
+      internalID: -6528487280419053856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_66
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 747
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bacde13c34af3f340800000000000000
+      internalID: 4896532388825193643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_67
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 747
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf7ac6de9a26c170800000000000000
+      internalID: 8198287033371361213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_68
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 747
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a531ae380bb9cd170800000000000000
+      internalID: 8204603803591906138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_69
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 747
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3e445280bc9eeb0800000000000000
+      internalID: -4689994301084212250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_70
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 747
+        width: 40
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d17d5b47ef226c10800000000000000
+      internalID: 2045249851227992534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_71
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 771
+        width: 41
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57eba76716bf7e10800000000000000
+      internalID: 2197675354819913562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_72
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 747
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af6cca4ca9af8b40800000000000000
+      internalID: 5444757031968599970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_73
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 766
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18869e13210e5790800000000000000
+      internalID: -7539587475822966755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_74
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 747
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17abfebda0e28750800000000000000
+      internalID: 6305849465110243101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_75
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 746
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17a7380ab3a4e4d0800000000000000
+      internalID: -3106177823581690086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_76
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 746
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297f917d4bb591be0800000000000000
+      internalID: -1506071768117676142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_77
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 746
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261c0fb8b96b7d920800000000000000
+      internalID: 3015079254731833698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_78
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 747
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09f269c400ef4280800000000000000
+      internalID: -9056774014455580405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_79
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 747
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80826006196d75570800000000000000
+      internalID: 8455462745281013768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_80
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 747
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2910e4b285c667ea0800000000000000
+      internalID: -5875389537918778990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_81
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 747
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebf1889fef4629a0800000000000000
+      internalID: -6258226741710291997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_82
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 747
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e4fbff444a95f10800000000000000
+      internalID: 2259017304358473229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_83
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 746
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631f4f6958da198a0800000000000000
+      internalID: -6300063614439722698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_84
+      rect:
+        serializedVersion: 2
+        x: 1735
+        y: 746
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6df6495840a60d50800000000000000
+      internalID: 6703221327983476074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_85
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 654
+        width: 10
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7577a2750a364f20800000000000000
+      internalID: 3406473963225183615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_86
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 639
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d8399ed9d5e17a0800000000000000
+      internalID: -6404578687264256733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_87
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 639
+        width: 18
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aceb77c5c3fffe620800000000000000
+      internalID: 2805741727589580490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_88
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 639
+        width: 19
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bd41455af98df70800000000000000
+      internalID: 9212288570215422731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_89
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 639
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88f4521b43d95a20800000000000000
+      internalID: 3051702541903788173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_90
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 639
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6e9a067bf6e6370800000000000000
+      internalID: 8317708395191330513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_91
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 637
+        width: 58
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401fe26dc5c21ace0800000000000000
+      internalID: -1395785632266129148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_92
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 639
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5a84d5a1d282d30800000000000000
+      internalID: 4406821826639472108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_93
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 623
+        width: 15
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577674ce0aa9056c0800000000000000
+      internalID: -4156652440113420427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_94
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 639
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f11e2dbced05550800000000000000
+      internalID: 6147658458358423373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_95
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 638
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94428fdbb11b0dc90800000000000000
+      internalID: -7147017875927587767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 1281
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108d46092651d07c0800000000000000
+      internalID: -4103600172391147519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_97
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 359
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0dc5c4d11070e3c0800000000000000
+      internalID: -4332339619643929330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_98
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 359
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8630c81f0cb1faa80800000000000000
+      internalID: -8453507460050975896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_99
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 359
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d2de854d59d0400800000000000000
+      internalID: 292054290106494243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_100
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 359
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0fab46f9feeaae0800000000000000
+      internalID: -1536026955017948987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_101
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 359
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c818ee590d19410800000000000000
+      internalID: 1482195094751775857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_102
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 359
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c141e608b0dacc0800000000000000
+      internalID: -3698287072770777969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_103
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 359
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1daf79381d2f3bc0800000000000000
+      internalID: -3801269978410275557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_104
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 358
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08cd79e42d78e5c0800000000000000
+      internalID: -4185958256151246836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_105
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 359
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4539abf00c63f2bf0800000000000000
+      internalID: -346998447758732460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_106
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 358
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b585fe969cc7fc0800000000000000
+      internalID: -3495697753922053331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_107
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 359
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425e2b59813c784a0800000000000000
+      internalID: -6591085019275270876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_108
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 359
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa598d3fbca2fb810800000000000000
+      internalID: 1783191032919791023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_109
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 378
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5cd2dd1fe337aa70800000000000000
+      internalID: 8838089895828446301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_110
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 358
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630b3af72f3873500800000000000000
+      internalID: 375914171455483958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_111
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 378
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017dafd7430459140800000000000000
+      internalID: 4725753978191271696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_112
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 359
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2a4500d23939950800000000000000
+      internalID: 6454664512440410833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_113
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 359
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87324dc52eaadcc0800000000000000
+      internalID: -3685441867668637814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_114
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 358
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fd22e74238da7c0800000000000000
+      internalID: -4058443496432672876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_115
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 359
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f93fc368c9ede1c0800000000000000
+      internalID: -4472661808031778314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_116
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 359
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81398bee2deacad90800000000000000
+      internalID: -7085095892789193960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_117
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 359
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab42f07bdaec8d30800000000000000
+      internalID: 4435177961266760617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_118
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 358
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ca6a188ced48080800000000000000
+      internalID: -9185972387178959852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_119
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 359
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d334a7a7eee20a670800000000000000
+      internalID: 8547883694541128509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_120
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 358
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efad72cfd83f38050800000000000000
+      internalID: 5801748536129739518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_121
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 359
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b0ccd1cbe53f550800000000000000
+      internalID: 6193398074611338082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_122
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 359
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636e20f8ee866b650800000000000000
+      internalID: 6248296906833978934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_123
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 378
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170b5765bed99f260800000000000000
+      internalID: 7131905119011319921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_124
+      rect:
+        serializedVersion: 2
+        x: 1551
+        y: 359
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80211f65ba0f0fcd0800000000000000
+      internalID: -2526254772266135032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_125
+      rect:
+        serializedVersion: 2
+        x: 1593
+        y: 359
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee85f4294d087150800000000000000
+      internalID: 5870456722081287908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_126
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 359
+        width: 40
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180a87e28da9a3dc0800000000000000
+      internalID: -3658441494001835903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_127
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 359
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590f595bb1b83f770800000000000000
+      internalID: 8643405060980994197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_128
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 359
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1dffda68dd2a6a0800000000000000
+      internalID: -6439340946671808047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_129
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 359
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f462f1ceb9cab30800000000000000
+      internalID: 4299983182669172634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_130
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 358
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ba9f6d92ba14160800000000000000
+      internalID: 7008070691353897782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_131
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 358
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cf76e149d5e6a50800000000000000
+      internalID: 6516248601598360618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_132
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 358
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd3019cbdf80607e0800000000000000
+      internalID: -1799741115204566051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_133
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 358
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12be88b097497fd20800000000000000
+      internalID: 3312279298559765281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_134
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 358
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4a2ab41f2c51e90800000000000000
+      internalID: -7055518899594156849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_135
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 358
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2b781b3aa549570800000000000000
+      internalID: 8472496458095375021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_136
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 252
+        width: 15
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1edc94ab4c58ff890800000000000000
+      internalID: -7422066580897804831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_137
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 235
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf605270e5a43d50800000000000000
+      internalID: 6716175327725383611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_138
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 235
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f909c58f0e924a90800000000000000
+      internalID: -7331123453899503117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_139
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 235
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce1ce331aca7a0c0800000000000000
+      internalID: -4564489888955883834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_140
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 235
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517a62776ae4f9360800000000000000
+      internalID: 7178542807922419477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_141
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 235
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb842a8935e8c8c80800000000000000
+      internalID: -8319117921965946693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_142
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 235
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f19179dbe3f2dc10800000000000000
+      internalID: 2076990572462182898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Bar_143
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 234
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c3ef25c7529bd10800000000000000
+      internalID: 2141784313689947156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fa63afd9eedb6f4499efdb0982403d3f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Instructions-Bar_0: -1878606577618065341
+      Instructions-Bar_1: 6811798500083075987
+      Instructions-Bar_10: 118266114272735101
+      Instructions-Bar_100: -1536026955017948987
+      Instructions-Bar_101: 1482195094751775857
+      Instructions-Bar_102: -3698287072770777969
+      Instructions-Bar_103: -3801269978410275557
+      Instructions-Bar_104: -4185958256151246836
+      Instructions-Bar_105: -346998447758732460
+      Instructions-Bar_106: -3495697753922053331
+      Instructions-Bar_107: -6591085019275270876
+      Instructions-Bar_108: 1783191032919791023
+      Instructions-Bar_109: 8838089895828446301
+      Instructions-Bar_11: -618029617125252319
+      Instructions-Bar_110: 375914171455483958
+      Instructions-Bar_111: 4725753978191271696
+      Instructions-Bar_112: 6454664512440410833
+      Instructions-Bar_113: -3685441867668637814
+      Instructions-Bar_114: -4058443496432672876
+      Instructions-Bar_115: -4472661808031778314
+      Instructions-Bar_116: -7085095892789193960
+      Instructions-Bar_117: 4435177961266760617
+      Instructions-Bar_118: -9185972387178959852
+      Instructions-Bar_119: 8547883694541128509
+      Instructions-Bar_12: -3816395691264640726
+      Instructions-Bar_120: 5801748536129739518
+      Instructions-Bar_121: 6193398074611338082
+      Instructions-Bar_122: 6248296906833978934
+      Instructions-Bar_123: 7131905119011319921
+      Instructions-Bar_124: -2526254772266135032
+      Instructions-Bar_125: 5870456722081287908
+      Instructions-Bar_126: -3658441494001835903
+      Instructions-Bar_127: 8643405060980994197
+      Instructions-Bar_128: -6439340946671808047
+      Instructions-Bar_129: 4299983182669172634
+      Instructions-Bar_13: -2807134499320824479
+      Instructions-Bar_130: 7008070691353897782
+      Instructions-Bar_131: 6516248601598360618
+      Instructions-Bar_132: -1799741115204566051
+      Instructions-Bar_133: 3312279298559765281
+      Instructions-Bar_134: -7055518899594156849
+      Instructions-Bar_135: 8472496458095375021
+      Instructions-Bar_136: -7422066580897804831
+      Instructions-Bar_137: 6716175327725383611
+      Instructions-Bar_138: -7331123453899503117
+      Instructions-Bar_139: -4564489888955883834
+      Instructions-Bar_14: -3494901355279800497
+      Instructions-Bar_140: 7178542807922419477
+      Instructions-Bar_141: -8319117921965946693
+      Instructions-Bar_142: 2076990572462182898
+      Instructions-Bar_143: 2141784313689947156
+      Instructions-Bar_15: -758059608347035189
+      Instructions-Bar_16: 4167436271984085837
+      Instructions-Bar_17: 8834855655257044395
+      Instructions-Bar_18: 5476636481622929168
+      Instructions-Bar_19: 2026269690992652271
+      Instructions-Bar_2: -1153333400545951534
+      Instructions-Bar_20: 2387117926043422975
+      Instructions-Bar_21: -6160345330918486986
+      Instructions-Bar_22: -1642634586148916122
+      Instructions-Bar_23: -772782346254972251
+      Instructions-Bar_24: -2394428845098361358
+      Instructions-Bar_25: 3621829431886095404
+      Instructions-Bar_26: 1607741449130842468
+      Instructions-Bar_27: 6656823366123411023
+      Instructions-Bar_28: -1830821497722218749
+      Instructions-Bar_29: 6216641016064122932
+      Instructions-Bar_3: -6530795711507819088
+      Instructions-Bar_30: -4389096156092810617
+      Instructions-Bar_31: -7818081859373556667
+      Instructions-Bar_32: 855742423210088003
+      Instructions-Bar_33: -2359758517260959430
+      Instructions-Bar_34: 2518448122603650895
+      Instructions-Bar_35: 6945244916642646851
+      Instructions-Bar_36: 4150097658994362701
+      Instructions-Bar_37: -2453367764753914662
+      Instructions-Bar_38: 5268531267924050503
+      Instructions-Bar_39: 4911326858589510453
+      Instructions-Bar_4: 8314677427358026994
+      Instructions-Bar_40: 2771524301908607324
+      Instructions-Bar_41: -5941962098919694275
+      Instructions-Bar_42: 2402465036435657455
+      Instructions-Bar_43: 9008848955029280445
+      Instructions-Bar_44: -7465485467043642267
+      Instructions-Bar_45: -272291629602116683
+      Instructions-Bar_46: 2697266775343284643
+      Instructions-Bar_47: 1607092149001066663
+      Instructions-Bar_48: 2761293476170190945
+      Instructions-Bar_49: -5849308090468497860
+      Instructions-Bar_5: 4158736828966670690
+      Instructions-Bar_50: -2997328930473588375
+      Instructions-Bar_51: 4189171572354350283
+      Instructions-Bar_52: 14393763897680581
+      Instructions-Bar_53: -2943358097659022544
+      Instructions-Bar_54: 2753155936998191268
+      Instructions-Bar_55: 2285516546810846283
+      Instructions-Bar_56: 9147455964634581244
+      Instructions-Bar_57: -1120061432355687721
+      Instructions-Bar_58: 460466363413164258
+      Instructions-Bar_59: -6484326002082652402
+      Instructions-Bar_6: 5964996206512245696
+      Instructions-Bar_60: 6559573134795976526
+      Instructions-Bar_61: 8127666958852297055
+      Instructions-Bar_62: 4300369087446347219
+      Instructions-Bar_63: 1963685850315478029
+      Instructions-Bar_64: -7618466657281424943
+      Instructions-Bar_65: -6528487280419053856
+      Instructions-Bar_66: 4896532388825193643
+      Instructions-Bar_67: 8198287033371361213
+      Instructions-Bar_68: 8204603803591906138
+      Instructions-Bar_69: -4689994301084212250
+      Instructions-Bar_7: 6382877895831074889
+      Instructions-Bar_70: 2045249851227992534
+      Instructions-Bar_71: 2197675354819913562
+      Instructions-Bar_72: 5444757031968599970
+      Instructions-Bar_73: -7539587475822966755
+      Instructions-Bar_74: 6305849465110243101
+      Instructions-Bar_75: -3106177823581690086
+      Instructions-Bar_76: -1506071768117676142
+      Instructions-Bar_77: 3015079254731833698
+      Instructions-Bar_78: -9056774014455580405
+      Instructions-Bar_79: 8455462745281013768
+      Instructions-Bar_8: -5035984524528739679
+      Instructions-Bar_80: -5875389537918778990
+      Instructions-Bar_81: -6258226741710291997
+      Instructions-Bar_82: 2259017304358473229
+      Instructions-Bar_83: -6300063614439722698
+      Instructions-Bar_84: 6703221327983476074
+      Instructions-Bar_85: 3406473963225183615
+      Instructions-Bar_86: -6404578687264256733
+      Instructions-Bar_87: 2805741727589580490
+      Instructions-Bar_88: 9212288570215422731
+      Instructions-Bar_89: 3051702541903788173
+      Instructions-Bar_9: -913318193480483220
+      Instructions-Bar_90: 8317708395191330513
+      Instructions-Bar_91: -1395785632266129148
+      Instructions-Bar_92: 4406821826639472108
+      Instructions-Bar_93: -4156652440113420427
+      Instructions-Bar_94: 6147658458358423373
+      Instructions-Bar_95: -7147017875927587767
+      Instructions-Bar_96: -4103600172391147519
+      Instructions-Bar_97: -4332339619643929330
+      Instructions-Bar_98: -8453507460050975896
+      Instructions-Bar_99: 292054290106494243
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

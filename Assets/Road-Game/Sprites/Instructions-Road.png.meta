@@ -1,0 +1,4784 @@
+fileFormatVersion: 2
+guid: 07ad5f8452e101440b67cef66c794512
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2108854760458622722
+    second: Instructions-Road_0
+  - first:
+      213: -4818979111568337899
+    second: Instructions-Road_1
+  - first:
+      213: 4013400325524487102
+    second: Instructions-Road_2
+  - first:
+      213: -5297687166673497845
+    second: Instructions-Road_3
+  - first:
+      213: -6274604250480873680
+    second: Instructions-Road_4
+  - first:
+      213: -4027301221570622830
+    second: Instructions-Road_5
+  - first:
+      213: 8138672028230667075
+    second: Instructions-Road_6
+  - first:
+      213: 9179819120942753512
+    second: Instructions-Road_7
+  - first:
+      213: -5690056062723178066
+    second: Instructions-Road_8
+  - first:
+      213: -3118210988299599625
+    second: Instructions-Road_9
+  - first:
+      213: 3783118555875879107
+    second: Instructions-Road_10
+  - first:
+      213: -5316941549476745542
+    second: Instructions-Road_11
+  - first:
+      213: -3723226734064224858
+    second: Instructions-Road_12
+  - first:
+      213: 6387198828938721163
+    second: Instructions-Road_13
+  - first:
+      213: -2820680695900493088
+    second: Instructions-Road_14
+  - first:
+      213: 2843622920964789667
+    second: Instructions-Road_15
+  - first:
+      213: 4249748507086933390
+    second: Instructions-Road_16
+  - first:
+      213: 5120144489606331369
+    second: Instructions-Road_17
+  - first:
+      213: -929773462808339509
+    second: Instructions-Road_18
+  - first:
+      213: 8585550719366755377
+    second: Instructions-Road_19
+  - first:
+      213: 1235230155207618382
+    second: Instructions-Road_20
+  - first:
+      213: 1173287098878366721
+    second: Instructions-Road_21
+  - first:
+      213: 4661158299267835775
+    second: Instructions-Road_22
+  - first:
+      213: -3625342312002322122
+    second: Instructions-Road_23
+  - first:
+      213: -4226013413174249163
+    second: Instructions-Road_24
+  - first:
+      213: 4151322454949244984
+    second: Instructions-Road_25
+  - first:
+      213: -9090860968084434436
+    second: Instructions-Road_26
+  - first:
+      213: -6141020081209894828
+    second: Instructions-Road_27
+  - first:
+      213: 5261005306539755235
+    second: Instructions-Road_28
+  - first:
+      213: -788610679925333884
+    second: Instructions-Road_29
+  - first:
+      213: -1433559155748083377
+    second: Instructions-Road_30
+  - first:
+      213: -8372781774747777320
+    second: Instructions-Road_31
+  - first:
+      213: 117966886551594930
+    second: Instructions-Road_32
+  - first:
+      213: -5149747585066348975
+    second: Instructions-Road_33
+  - first:
+      213: 8932990178623777992
+    second: Instructions-Road_34
+  - first:
+      213: -6847692576064221740
+    second: Instructions-Road_35
+  - first:
+      213: -1600290377105070812
+    second: Instructions-Road_36
+  - first:
+      213: -2964396977670540255
+    second: Instructions-Road_37
+  - first:
+      213: 2393950740401767194
+    second: Instructions-Road_38
+  - first:
+      213: -5577395012565300015
+    second: Instructions-Road_39
+  - first:
+      213: 7968118503814646239
+    second: Instructions-Road_40
+  - first:
+      213: 4157427216270435181
+    second: Instructions-Road_41
+  - first:
+      213: 2928602504418401095
+    second: Instructions-Road_42
+  - first:
+      213: -6527178577341626907
+    second: Instructions-Road_43
+  - first:
+      213: -5959179901046415980
+    second: Instructions-Road_44
+  - first:
+      213: 8087075822306879113
+    second: Instructions-Road_45
+  - first:
+      213: 5446072599158391051
+    second: Instructions-Road_46
+  - first:
+      213: 5434354833827523986
+    second: Instructions-Road_47
+  - first:
+      213: 5013389158631814792
+    second: Instructions-Road_48
+  - first:
+      213: -509974862977712994
+    second: Instructions-Road_49
+  - first:
+      213: -8793161021825687351
+    second: Instructions-Road_50
+  - first:
+      213: -6700890062790039267
+    second: Instructions-Road_51
+  - first:
+      213: 5072980654020929374
+    second: Instructions-Road_52
+  - first:
+      213: 6134469848585629993
+    second: Instructions-Road_53
+  - first:
+      213: -960841596139754920
+    second: Instructions-Road_54
+  - first:
+      213: -2399314072928503425
+    second: Instructions-Road_55
+  - first:
+      213: -7263637176850020735
+    second: Instructions-Road_56
+  - first:
+      213: -510570486971275905
+    second: Instructions-Road_57
+  - first:
+      213: 4015065473840720565
+    second: Instructions-Road_58
+  - first:
+      213: -7875486677770214590
+    second: Instructions-Road_59
+  - first:
+      213: 5448729779534424358
+    second: Instructions-Road_60
+  - first:
+      213: -1666082054310358662
+    second: Instructions-Road_61
+  - first:
+      213: -1207891038438930656
+    second: Instructions-Road_62
+  - first:
+      213: 5816324319965987172
+    second: Instructions-Road_63
+  - first:
+      213: 1105687546025269195
+    second: Instructions-Road_64
+  - first:
+      213: 7220513780907712033
+    second: Instructions-Road_65
+  - first:
+      213: 5315468818569180359
+    second: Instructions-Road_66
+  - first:
+      213: -3727759538241649291
+    second: Instructions-Road_67
+  - first:
+      213: -5649755330999901880
+    second: Instructions-Road_68
+  - first:
+      213: 5665054260435666988
+    second: Instructions-Road_69
+  - first:
+      213: -2627325523274933374
+    second: Instructions-Road_70
+  - first:
+      213: 3817391489831619004
+    second: Instructions-Road_71
+  - first:
+      213: -767263198413496898
+    second: Instructions-Road_72
+  - first:
+      213: 7019095971096102684
+    second: Instructions-Road_73
+  - first:
+      213: 3878474169180370183
+    second: Instructions-Road_74
+  - first:
+      213: 8861753812616841861
+    second: Instructions-Road_75
+  - first:
+      213: -6028075028591098458
+    second: Instructions-Road_76
+  - first:
+      213: 7182053436283678604
+    second: Instructions-Road_77
+  - first:
+      213: 2189593325224324882
+    second: Instructions-Road_78
+  - first:
+      213: -2793184123278067065
+    second: Instructions-Road_79
+  - first:
+      213: 6458809340741799714
+    second: Instructions-Road_80
+  - first:
+      213: 4697497596677949856
+    second: Instructions-Road_81
+  - first:
+      213: 747976597070052857
+    second: Instructions-Road_82
+  - first:
+      213: -6301364668748742028
+    second: Instructions-Road_83
+  - first:
+      213: -5272478749198208442
+    second: Instructions-Road_84
+  - first:
+      213: 3106529054511621033
+    second: Instructions-Road_85
+  - first:
+      213: 7381620690049041534
+    second: Instructions-Road_86
+  - first:
+      213: -8645033309014863506
+    second: Instructions-Road_87
+  - first:
+      213: 8895446963480936294
+    second: Instructions-Road_88
+  - first:
+      213: -193796270458460835
+    second: Instructions-Road_89
+  - first:
+      213: 8900211819733146984
+    second: Instructions-Road_90
+  - first:
+      213: 6961421532037897155
+    second: Instructions-Road_91
+  - first:
+      213: -3929566534249204657
+    second: Instructions-Road_92
+  - first:
+      213: -5127595459267294887
+    second: Instructions-Road_93
+  - first:
+      213: 5784089822366583290
+    second: Instructions-Road_94
+  - first:
+      213: -1824881148509277458
+    second: Instructions-Road_95
+  - first:
+      213: 6177941366167447036
+    second: Instructions-Road_96
+  - first:
+      213: -1608577224348279432
+    second: Instructions-Road_97
+  - first:
+      213: 7621001967422394073
+    second: Instructions-Road_98
+  - first:
+      213: 3184500996068088758
+    second: Instructions-Road_99
+  - first:
+      213: 3026403998283312364
+    second: Instructions-Road_100
+  - first:
+      213: 1838080921676639153
+    second: Instructions-Road_101
+  - first:
+      213: 6710964746256676979
+    second: Instructions-Road_102
+  - first:
+      213: 834208144369965832
+    second: Instructions-Road_103
+  - first:
+      213: 3090009276319079679
+    second: Instructions-Road_104
+  - first:
+      213: -925881683063539364
+    second: Instructions-Road_105
+  - first:
+      213: 7632943323514494589
+    second: Instructions-Road_106
+  - first:
+      213: -2749174200124639757
+    second: Instructions-Road_107
+  - first:
+      213: -8370901565570921040
+    second: Instructions-Road_108
+  - first:
+      213: 524551995394218096
+    second: Instructions-Road_109
+  - first:
+      213: 1051090104764459845
+    second: Instructions-Road_110
+  - first:
+      213: -1879028416431563219
+    second: Instructions-Road_111
+  - first:
+      213: 8163527861102779806
+    second: Instructions-Road_112
+  - first:
+      213: 5450226782753923439
+    second: Instructions-Road_113
+  - first:
+      213: 8297961332469673127
+    second: Instructions-Road_114
+  - first:
+      213: 2579290374337192297
+    second: Instructions-Road_115
+  - first:
+      213: -2961243161422786115
+    second: Instructions-Road_116
+  - first:
+      213: 2870080462050844853
+    second: Instructions-Road_117
+  - first:
+      213: -6624415945806580551
+    second: Instructions-Road_118
+  - first:
+      213: 4365589260326657532
+    second: Instructions-Road_119
+  - first:
+      213: 139310354807744216
+    second: Instructions-Road_120
+  - first:
+      213: -4466318275070568418
+    second: Instructions-Road_121
+  - first:
+      213: -5462896612481712105
+    second: Instructions-Road_122
+  - first:
+      213: 7153801267432453637
+    second: Instructions-Road_123
+  - first:
+      213: -8517361417079606757
+    second: Instructions-Road_124
+  - first:
+      213: 8070882731455747787
+    second: Instructions-Road_125
+  - first:
+      213: -7397434542911348277
+    second: Instructions-Road_126
+  - first:
+      213: 394893865321366291
+    second: Instructions-Road_127
+  - first:
+      213: -3794714578003680674
+    second: Instructions-Road_128
+  - first:
+      213: 5747447172604793961
+    second: Instructions-Road_129
+  - first:
+      213: 3967389495467687572
+    second: Instructions-Road_130
+  - first:
+      213: -7274194121825588044
+    second: Instructions-Road_131
+  - first:
+      213: 5027148394339600439
+    second: Instructions-Road_132
+  - first:
+      213: -576373020490277731
+    second: Instructions-Road_133
+  - first:
+      213: -7978595409285840574
+    second: Instructions-Road_134
+  - first:
+      213: 7974033405809967831
+    second: Instructions-Road_135
+  - first:
+      213: 196040105916522811
+    second: Instructions-Road_136
+  - first:
+      213: -143441915386049970
+    second: Instructions-Road_137
+  - first:
+      213: 2418503382452557151
+    second: Instructions-Road_138
+  - first:
+      213: -8535877157298550419
+    second: Instructions-Road_139
+  - first:
+      213: 7906213946476770543
+    second: Instructions-Road_140
+  - first:
+      213: -9129798936910785435
+    second: Instructions-Road_141
+  - first:
+      213: 2430758506495262291
+    second: Instructions-Road_142
+  - first:
+      213: -5746304360386634313
+    second: Instructions-Road_143
+  - first:
+      213: -3093017894220221865
+    second: Instructions-Road_144
+  - first:
+      213: 8261552340850550632
+    second: Instructions-Road_145
+  - first:
+      213: -1346795424056019704
+    second: Instructions-Road_146
+  - first:
+      213: -1162922746967711702
+    second: Instructions-Road_147
+  - first:
+      213: 8050506696762803909
+    second: Instructions-Road_148
+  - first:
+      213: -4618180775933474290
+    second: Instructions-Road_149
+  - first:
+      213: -2139304548826935445
+    second: Instructions-Road_150
+  - first:
+      213: -6734331812777055218
+    second: Instructions-Road_151
+  - first:
+      213: 4906959540713236081
+    second: Instructions-Road_152
+  - first:
+      213: 8527833041670329300
+    second: Instructions-Road_153
+  - first:
+      213: -5515524462019505490
+    second: Instructions-Road_154
+  - first:
+      213: -7632336712341443730
+    second: Instructions-Road_155
+  - first:
+      213: -5446012599371640360
+    second: Instructions-Road_156
+  - first:
+      213: -8125574437399037145
+    second: Instructions-Road_157
+  - first:
+      213: -791710793907058986
+    second: Instructions-Road_158
+  - first:
+      213: 3553201533853711724
+    second: Instructions-Road_159
+  - first:
+      213: -8517333579908742329
+    second: Instructions-Road_160
+  - first:
+      213: -8713239863251251397
+    second: Instructions-Road_161
+  - first:
+      213: 9188937134781012365
+    second: Instructions-Road_162
+  - first:
+      213: 6221351970184567053
+    second: Instructions-Road_163
+  - first:
+      213: -6677720588182869393
+    second: Instructions-Road_164
+  - first:
+      213: -6926276663905884405
+    second: Instructions-Road_165
+  - first:
+      213: -6376723821551086802
+    second: Instructions-Road_166
+  - first:
+      213: -2054618860148938981
+    second: Instructions-Road_167
+  - first:
+      213: 4033639176511490970
+    second: Instructions-Road_168
+  - first:
+      213: -7044835373181287235
+    second: Instructions-Road_169
+  - first:
+      213: 3584040660550803118
+    second: Instructions-Road_170
+  - first:
+      213: 1782612701054416575
+    second: Instructions-Road_171
+  - first:
+      213: 7107899357086017770
+    second: Instructions-Road_172
+  - first:
+      213: 2285050265862656388
+    second: Instructions-Road_173
+  - first:
+      213: -339464570204412400
+    second: Instructions-Road_174
+  - first:
+      213: -1750023201289357531
+    second: Instructions-Road_175
+  - first:
+      213: -1871762487362281270
+    second: Instructions-Road_176
+  - first:
+      213: -2953139995535457459
+    second: Instructions-Road_177
+  - first:
+      213: -4596273997257449490
+    second: Instructions-Road_178
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Instructions-Road_0
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 1080
+        width: 15
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8e8ffb4c7dbb2e0800000000000000
+      internalID: -2108854760458622722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 1281
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51411f2b70c8f1db0800000000000000
+      internalID: -4818979111568337899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_2
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 1063
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbf258055672b730800000000000000
+      internalID: 4013400325524487102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_3
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1063
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01d74b1795da76b0800000000000000
+      internalID: -5297687166673497845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_4
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 1063
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f6eefada02ce8a0800000000000000
+      internalID: -6274604250480873680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_5
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1062
+        width: 38
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a49c460e62c18c0800000000000000
+      internalID: -4027301221570622830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_6
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 1082
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34bc812d61f52f070800000000000000
+      internalID: 8138672028230667075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_7
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1062
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6a12e8ad4456f70800000000000000
+      internalID: 9179819120942753512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_8
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1063
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1c35d782cd801b0800000000000000
+      internalID: -5690056062723178066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_9
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 1063
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0ceab80a3e9b4d0800000000000000
+      internalID: -3118210988299599625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_10
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1063
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8ab226846508430800000000000000
+      internalID: 3783118555875879107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_11
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 1063
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe6ce3c4dd6636b0800000000000000
+      internalID: -5316941549476745542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_12
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 1063
+        width: 19
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a53dd90301745cc0800000000000000
+      internalID: -3723226734064224858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_13
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 1063
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87feac7e73e3a850800000000000000
+      internalID: 6387198828938721163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_14
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 1062
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eaac080addead8d0800000000000000
+      internalID: -2820680695900493088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_15
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 1063
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5d34ffaf3967720800000000000000
+      internalID: 2843622920964789667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_16
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 1047
+        width: 19
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8dc9a540c32afa30800000000000000
+      internalID: 4249748507086933390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_17
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 1063
+        width: 19
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebb8ad19486e0740800000000000000
+      internalID: 5120144489606331369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_18
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 1082
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb59b336f7c813f0800000000000000
+      internalID: -929773462808339509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_19
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1063
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13474fc14e0062770800000000000000
+      internalID: 8585550719366755377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_20
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 1063
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f2009184b642110800000000000000
+      internalID: 1235230155207618382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_21
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 1063
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104913c666a584010800000000000000
+      internalID: 1173287098878366721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_22
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 1063
+        width: 19
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7729bdf6c2cfa040800000000000000
+      internalID: 4661158299267835775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_23
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 1062
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63188e7006230bdc0800000000000000
+      internalID: -3625342312002322122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_24
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 1082
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53976bbe03f2a55c0800000000000000
+      internalID: -4226013413174249163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_25
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 1062
+        width: 33
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8303a5337c57c9930800000000000000
+      internalID: 4151322454949244984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_26
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 1062
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf11dde6d16c6d180800000000000000
+      internalID: -9090860968084434436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_27
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 1062
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45891fcc5c6b6caa0800000000000000
+      internalID: -6141020081209894828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_28
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 938
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e64fb9c378d20940800000000000000
+      internalID: 5261005306539755235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_29
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 939
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480a8fcc3ca4e05f0800000000000000
+      internalID: -788610679925333884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_30
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 938
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f49602d0b89fa1ce0800000000000000
+      internalID: -1433559155748083377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_31
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 938
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d64b463657edcb80800000000000000
+      internalID: -8372781774747777320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_32
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 939
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7aa20224a13a100800000000000000
+      internalID: 117966886551594930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_33
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 958
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ec13d1bdb6888b0800000000000000
+      internalID: -5149747585066348975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_34
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 939
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc6cea0d3b58fb70800000000000000
+      internalID: 8932990178623777992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_35
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 939
+        width: 40
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ddcc98f1eb18f0a0800000000000000
+      internalID: -6847692576064221740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_36
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 939
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4252d277160aac9e0800000000000000
+      internalID: -1600290377105070812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_37
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 939
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124b4b4a7a85cd6d0800000000000000
+      internalID: -2964396977670540255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_38
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 939
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a134e63c385093120800000000000000
+      internalID: 2393950740401767194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_39
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 939
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc820059cc1992b0800000000000000
+      internalID: -5577395012565300015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_40
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 938
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9c614ff81749e60800000000000000
+      internalID: 7968118503814646239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_41
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 939
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d632755b60622b930800000000000000
+      internalID: 4157427216270435181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_42
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 923
+        width: 15
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b9d2c167c74a820800000000000000
+      internalID: 2928602504418401095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_43
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 939
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e543089aadca65a0800000000000000
+      internalID: -6527178577341626907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_44
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 958
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d1b7df37dbc4da0800000000000000
+      internalID: -5959179901046415980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_45
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 939
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986604cfc901b3070800000000000000
+      internalID: 8087075822306879113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_46
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 939
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0103d5ac26549b40800000000000000
+      internalID: 5446072599158391051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_47
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 939
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d67bdcde4ba6b40800000000000000
+      internalID: 5434354833827523986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_48
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 939
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8863b01b0e2239540800000000000000
+      internalID: 5013389158631814792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_49
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 939
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cb5d760943ce8f0800000000000000
+      internalID: -509974862977712994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_50
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 958
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0e44983aa68f580800000000000000
+      internalID: -8793161021825687351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_51
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 938
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d196470adf7a103a0800000000000000
+      internalID: -6700890062790039267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_52
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 939
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57a85be609d66640800000000000000
+      internalID: 5072980654020929374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_53
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 939
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9217a4253d3022550800000000000000
+      internalID: 6134469848585629993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_54
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 938
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85aaba8b8a76aa2f0800000000000000
+      internalID: -960841596139754920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_55
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 939
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f793082109ce3bed0800000000000000
+      internalID: -2399314072928503425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_56
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 939
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1868888d870623b90800000000000000
+      internalID: -7263637176850020735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_57
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 958
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f756743e8d61ae8f0800000000000000
+      internalID: -510570486971275905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_58
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 938
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba263696c068b730800000000000000
+      internalID: 4015065473840720565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_59
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 958
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2436f2ab796a4b290800000000000000
+      internalID: -7875486677770214590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_60
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 939
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629ed3aadd6cd9b40800000000000000
+      internalID: 5448729779534424358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_61
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 938
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a719d2ae233e0e8e0800000000000000
+      internalID: -1666082054310358662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_62
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 939
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027487e0085bc3fe0800000000000000
+      internalID: -1207891038438930656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_63
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 939
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461c90e172cb7b050800000000000000
+      internalID: 5816324319965987172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_64
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 938
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7d86507f0385f00800000000000000
+      internalID: 1105687546025269195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_65
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 938
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e11de170b643460800000000000000
+      internalID: 7220513780907712033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_66
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 928
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c43b795ab654c940800000000000000
+      internalID: 5315468818569180359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_67
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 846
+        width: 10
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57548035376544cc0800000000000000
+      internalID: -3727759538241649291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_68
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 831
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841a1ebc5790891b0800000000000000
+      internalID: -5649755330999901880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_69
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 830
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28c49ac5d05e9e40800000000000000
+      internalID: 5665054260435666988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_70
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 831
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b51e35b5dd98bd0800000000000000
+      internalID: -2627325523274933374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_71
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 831
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb94308a5591af430800000000000000
+      internalID: 3817391489831619004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_72
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 830
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd5559af222a55f0800000000000000
+      internalID: -767263198413496898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_73
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 830
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c170f81d896d86160800000000000000
+      internalID: 7019095971096102684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_74
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 706
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705368435bb13d530800000000000000
+      internalID: 3878474169180370183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_75
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 706
+        width: 21
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a8df714264bfa70800000000000000
+      internalID: 8861753812616841861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_76
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 707
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5cc6913b9f75ca0800000000000000
+      internalID: -6028075028591098458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_77
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 726
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fef835c87cba360800000000000000
+      internalID: 7182053436283678604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_78
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 707
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fef80478ff26e10800000000000000
+      internalID: 2189593325224324882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_79
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 707
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78affbbb6dd9c39d0800000000000000
+      internalID: -2793184123278067065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_80
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 707
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fc3ea00ec42a950800000000000000
+      internalID: 6458809340741799714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_81
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 707
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a98d3ffc2dd03140800000000000000
+      internalID: 4697497596677949856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_82
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 726
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd7aa880c8516a00800000000000000
+      internalID: 747976597070052857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_83
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 707
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472c807483e0d88a0800000000000000
+      internalID: -6301364668748742028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_84
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 726
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642be3c238464d6b0800000000000000
+      internalID: -5272478749198208442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_85
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 706
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3689a47bb9c1b20800000000000000
+      internalID: 3106529054511621033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_86
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 706
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e740c0978e8c07660800000000000000
+      internalID: 7381620690049041534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_87
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 691
+        width: 15
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61dfb0420ca60880800000000000000
+      internalID: -8645033309014863506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_88
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 726
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66fbb9812e9f27b70800000000000000
+      internalID: 8895446963480936294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_89
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 707
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55278c915f7f4df0800000000000000
+      internalID: -193796270458460835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_90
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 707
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d5de4ae77e38b70800000000000000
+      internalID: 8900211819733146984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_91
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 707
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbdfdc0000fb9060800000000000000
+      internalID: 6961421532037897155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_92
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 707
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4430dc8e006779c0800000000000000
+      internalID: -3929566534249204657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_93
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 706
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9598772d81f17d8b0800000000000000
+      internalID: -5127595459267294887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_94
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 707
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9cc1b4c07354050800000000000000
+      internalID: 5784089822366583290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_95
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 726
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee23cc99348bca6e0800000000000000
+      internalID: -1824881148509277458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_96
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 707
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf52a9db0f47cb550800000000000000
+      internalID: 6177941366167447036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_97
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 706
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ddfec798f2da9e0800000000000000
+      internalID: -1608577224348279432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_98
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 707
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dec3cc59ec33c960800000000000000
+      internalID: 7621001967422394073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_99
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 726
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb1481a8ce913c20800000000000000
+      internalID: 3184500996068088758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_100
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 707
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cecaf70e662fff920800000000000000
+      internalID: 3026403998283312364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_101
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 726
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb65f41cdc228910800000000000000
+      internalID: 1838080921676639153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_102
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 707
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3787cc861e2222d50800000000000000
+      internalID: 6710964746256676979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_103
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 707
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80bd8e133e3b39b00800000000000000
+      internalID: 834208144369965832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_104
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 707
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc19a3b01be1ea20800000000000000
+      internalID: 3090009276319079679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_105
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 706
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59f4f8c38b9623f0800000000000000
+      internalID: -925881683063539364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_106
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 707
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e55ccf289ade960800000000000000
+      internalID: 7632943323514494589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_107
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 706
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5f6e771a8f8d9d0800000000000000
+      internalID: -2749174200124639757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_108
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 706
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd4266806594db80800000000000000
+      internalID: -8370901565570921040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_109
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 707
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078d1b7b245974700800000000000000
+      internalID: 524551995394218096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_110
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 599
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54be961a1e8369e00800000000000000
+      internalID: 1051090104764459845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_111
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 618
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e5bbb5c995ce5e0800000000000000
+      internalID: -1879028416431563219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_112
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 599
+        width: 37
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d1903665daa4170800000000000000
+      internalID: 8163527861102779806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_113
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 599
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f612e53e16813ab40800000000000000
+      internalID: 5450226782753923439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_114
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 598
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac28cd0ed7482370800000000000000
+      internalID: 8297961332469673127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_115
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 598
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961e3f60eea7bc320800000000000000
+      internalID: 2579290374337192297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_116
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 599
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db117d5b80d87e6d0800000000000000
+      internalID: -2961243161422786115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_117
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 599
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0645159f294d720800000000000000
+      internalID: 2870080462050844853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_118
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 598
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4f3c18bc85114a0800000000000000
+      internalID: -6624415945806580551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_119
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 422
+        width: 151
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdd7096d40b59c30800000000000000
+      internalID: 4365589260326657532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_120
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 422
+        width: 151
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d669d3970eeee100800000000000000
+      internalID: 139310354807744216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_121
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 422
+        width: 150
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18559041337402c0800000000000000
+      internalID: -4466318275070568418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_122
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 422
+        width: 151
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710c7508974ef24b0800000000000000
+      internalID: -5462896612481712105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_123
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 319
+        width: 15
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506fc0ba958674360800000000000000
+      internalID: 7153801267432453637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_124
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 335
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b123a570be04cc980800000000000000
+      internalID: -8517361417079606757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_125
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 354
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc611483519810070800000000000000
+      internalID: 8070882731455747787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_126
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 335
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1a09cf978075990800000000000000
+      internalID: -7397434542911348277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_127
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 335
+        width: 40
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3130676d0e1fa7500800000000000000
+      internalID: 394893865321366291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_128
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 335
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5228125237765bc0800000000000000
+      internalID: -3794714578003680674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_129
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 334
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9649e6090c803cf40800000000000000
+      internalID: 5747447172604793961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_130
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 335
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49eb7fad9bffe0730800000000000000
+      internalID: 3967389495467687572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_131
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 335
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bce95d8cfedc0b90800000000000000
+      internalID: -7274194121825588044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_132
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 335
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73889c564d404c540800000000000000
+      internalID: 5027148394339600439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_133
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 335
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cde87aacf4008f0800000000000000
+      internalID: -576373020490277731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_134
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 335
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24184f66fb5564190800000000000000
+      internalID: -7978595409285840574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_135
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 334
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2c664622579ae60800000000000000
+      internalID: 7974033405809967831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_136
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 335
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3162ea007978b200800000000000000
+      internalID: 196040105916522811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_137
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 334
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a43838654620ef0800000000000000
+      internalID: -143441915386049970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_138
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 334
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f555a273300409120800000000000000
+      internalID: 2418503382452557151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_139
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 334
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6949d053f87a8980800000000000000
+      internalID: -8535877157298550419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_140
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 355
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe4bcf502b388bd60800000000000000
+      internalID: 7906213946476770543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_141
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 335
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56491b61d307c4180800000000000000
+      internalID: -9129798936910785435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_142
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 354
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35eb862abf9cbb120800000000000000
+      internalID: 2430758506495262291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_143
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 354
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd50e321a60140b0800000000000000
+      internalID: -5746304360386634313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_144
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 335
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752b31bdc946315d0800000000000000
+      internalID: -3093017894220221865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_145
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 335
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867a1b9151ee6a270800000000000000
+      internalID: 8261552340850550632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_146
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 335
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805f40c82b83f4de0800000000000000
+      internalID: -1346795424056019704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_147
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 334
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20a4cd4ce77cdfe0800000000000000
+      internalID: -1162922746967711702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_148
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 335
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c64372ff2529bf60800000000000000
+      internalID: 8050506696762803909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_149
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 335
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a82fd6d0de8efb0800000000000000
+      internalID: -4618180775933474290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_150
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 335
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f0bcce8d9af42e0800000000000000
+      internalID: -2139304548826935445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_151
+      rect:
+        serializedVersion: 2
+        x: 1531
+        y: 319
+        width: 15
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cafc375e8da82a0800000000000000
+      internalID: -6734331812777055218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_152
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 335
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1762d6f34b5091440800000000000000
+      internalID: 4906959540713236081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_153
+      rect:
+        serializedVersion: 2
+        x: 1578
+        y: 335
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3599018f2f85670800000000000000
+      internalID: 8527833041670329300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_154
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 335
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2995b69bbe473b0800000000000000
+      internalID: -5515524462019505490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_155
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 334
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b27bea23e741690800000000000000
+      internalID: -7632336712341443730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_156
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 211
+        width: 15
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1d6242560eb64b0800000000000000
+      internalID: -5446012599371640360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_157
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 227
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bf5dea9192c3f80800000000000000
+      internalID: -8125574437399037145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_158
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 246
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d6c3544a374305f0800000000000000
+      internalID: -791710793907058986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_159
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 227
+        width: 43
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d39b828f18f4130800000000000000
+      internalID: 3553201533853711724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_160
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 227
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74388006c3a5cc980800000000000000
+      internalID: -8517333579908742329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_161
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 227
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fc224528a541780800000000000000
+      internalID: -8713239863251251397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_162
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 227
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89940693a9a58f70800000000000000
+      internalID: 9188937134781012365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_163
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 227
+        width: 15
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09178d97aea65650800000000000000
+      internalID: 6221351970184567053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_164
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 227
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a2c005188f353a0800000000000000
+      internalID: -6677720588182869393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_165
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 211
+        width: 10
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07efc7321ce0ef90800000000000000
+      internalID: -6926276663905884405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_166
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 227
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e231da938735187a0800000000000000
+      internalID: -6376723821551086802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_167
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 227
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17210458078c73e0800000000000000
+      internalID: -2054618860148938981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_168
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 226
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b011cb57d5af730800000000000000
+      internalID: 4033639176511490970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_169
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 226
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db44c60ad87bb3e90800000000000000
+      internalID: -7044835373181287235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_170
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 226
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaedfa0edf11db130800000000000000
+      internalID: 3584040660550803118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_171
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 120
+        width: 15
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6b2729ecc1db810800000000000000
+      internalID: 1782612701054416575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_172
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 103
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8e6565ec454a260800000000000000
+      internalID: 7107899357086017770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_173
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 103
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481d7ae2c1126bf10800000000000000
+      internalID: 2285050265862656388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_174
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 103
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016a22f95caf94bf0800000000000000
+      internalID: -339464570204412400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_175
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 103
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527b472ab2ba6b7e0800000000000000
+      internalID: -1750023201289357531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_176
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 103
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0aedc4fe92606e0800000000000000
+      internalID: -1871762487362281270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_177
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 103
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d434c1a02d65407d0800000000000000
+      internalID: -2953139995535457459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Instructions-Road_178
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 102
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefda1fc621c630c0800000000000000
+      internalID: -4596273997257449490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ef529d7265ade414c9114082ba644166
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Instructions-Road_0: -2108854760458622722
+      Instructions-Road_1: -4818979111568337899
+      Instructions-Road_10: 3783118555875879107
+      Instructions-Road_100: 3026403998283312364
+      Instructions-Road_101: 1838080921676639153
+      Instructions-Road_102: 6710964746256676979
+      Instructions-Road_103: 834208144369965832
+      Instructions-Road_104: 3090009276319079679
+      Instructions-Road_105: -925881683063539364
+      Instructions-Road_106: 7632943323514494589
+      Instructions-Road_107: -2749174200124639757
+      Instructions-Road_108: -8370901565570921040
+      Instructions-Road_109: 524551995394218096
+      Instructions-Road_11: -5316941549476745542
+      Instructions-Road_110: 1051090104764459845
+      Instructions-Road_111: -1879028416431563219
+      Instructions-Road_112: 8163527861102779806
+      Instructions-Road_113: 5450226782753923439
+      Instructions-Road_114: 8297961332469673127
+      Instructions-Road_115: 2579290374337192297
+      Instructions-Road_116: -2961243161422786115
+      Instructions-Road_117: 2870080462050844853
+      Instructions-Road_118: -6624415945806580551
+      Instructions-Road_119: 4365589260326657532
+      Instructions-Road_12: -3723226734064224858
+      Instructions-Road_120: 139310354807744216
+      Instructions-Road_121: -4466318275070568418
+      Instructions-Road_122: -5462896612481712105
+      Instructions-Road_123: 7153801267432453637
+      Instructions-Road_124: -8517361417079606757
+      Instructions-Road_125: 8070882731455747787
+      Instructions-Road_126: -7397434542911348277
+      Instructions-Road_127: 394893865321366291
+      Instructions-Road_128: -3794714578003680674
+      Instructions-Road_129: 5747447172604793961
+      Instructions-Road_13: 6387198828938721163
+      Instructions-Road_130: 3967389495467687572
+      Instructions-Road_131: -7274194121825588044
+      Instructions-Road_132: 5027148394339600439
+      Instructions-Road_133: -576373020490277731
+      Instructions-Road_134: -7978595409285840574
+      Instructions-Road_135: 7974033405809967831
+      Instructions-Road_136: 196040105916522811
+      Instructions-Road_137: -143441915386049970
+      Instructions-Road_138: 2418503382452557151
+      Instructions-Road_139: -8535877157298550419
+      Instructions-Road_14: -2820680695900493088
+      Instructions-Road_140: 7906213946476770543
+      Instructions-Road_141: -9129798936910785435
+      Instructions-Road_142: 2430758506495262291
+      Instructions-Road_143: -5746304360386634313
+      Instructions-Road_144: -3093017894220221865
+      Instructions-Road_145: 8261552340850550632
+      Instructions-Road_146: -1346795424056019704
+      Instructions-Road_147: -1162922746967711702
+      Instructions-Road_148: 8050506696762803909
+      Instructions-Road_149: -4618180775933474290
+      Instructions-Road_15: 2843622920964789667
+      Instructions-Road_150: -2139304548826935445
+      Instructions-Road_151: -6734331812777055218
+      Instructions-Road_152: 4906959540713236081
+      Instructions-Road_153: 8527833041670329300
+      Instructions-Road_154: -5515524462019505490
+      Instructions-Road_155: -7632336712341443730
+      Instructions-Road_156: -5446012599371640360
+      Instructions-Road_157: -8125574437399037145
+      Instructions-Road_158: -791710793907058986
+      Instructions-Road_159: 3553201533853711724
+      Instructions-Road_16: 4249748507086933390
+      Instructions-Road_160: -8517333579908742329
+      Instructions-Road_161: -8713239863251251397
+      Instructions-Road_162: 9188937134781012365
+      Instructions-Road_163: 6221351970184567053
+      Instructions-Road_164: -6677720588182869393
+      Instructions-Road_165: -6926276663905884405
+      Instructions-Road_166: -6376723821551086802
+      Instructions-Road_167: -2054618860148938981
+      Instructions-Road_168: 4033639176511490970
+      Instructions-Road_169: -7044835373181287235
+      Instructions-Road_17: 5120144489606331369
+      Instructions-Road_170: 3584040660550803118
+      Instructions-Road_171: 1782612701054416575
+      Instructions-Road_172: 7107899357086017770
+      Instructions-Road_173: 2285050265862656388
+      Instructions-Road_174: -339464570204412400
+      Instructions-Road_175: -1750023201289357531
+      Instructions-Road_176: -1871762487362281270
+      Instructions-Road_177: -2953139995535457459
+      Instructions-Road_178: -4596273997257449490
+      Instructions-Road_18: -929773462808339509
+      Instructions-Road_19: 8585550719366755377
+      Instructions-Road_2: 4013400325524487102
+      Instructions-Road_20: 1235230155207618382
+      Instructions-Road_21: 1173287098878366721
+      Instructions-Road_22: 4661158299267835775
+      Instructions-Road_23: -3625342312002322122
+      Instructions-Road_24: -4226013413174249163
+      Instructions-Road_25: 4151322454949244984
+      Instructions-Road_26: -9090860968084434436
+      Instructions-Road_27: -6141020081209894828
+      Instructions-Road_28: 5261005306539755235
+      Instructions-Road_29: -788610679925333884
+      Instructions-Road_3: -5297687166673497845
+      Instructions-Road_30: -1433559155748083377
+      Instructions-Road_31: -8372781774747777320
+      Instructions-Road_32: 117966886551594930
+      Instructions-Road_33: -5149747585066348975
+      Instructions-Road_34: 8932990178623777992
+      Instructions-Road_35: -6847692576064221740
+      Instructions-Road_36: -1600290377105070812
+      Instructions-Road_37: -2964396977670540255
+      Instructions-Road_38: 2393950740401767194
+      Instructions-Road_39: -5577395012565300015
+      Instructions-Road_4: -6274604250480873680
+      Instructions-Road_40: 7968118503814646239
+      Instructions-Road_41: 4157427216270435181
+      Instructions-Road_42: 2928602504418401095
+      Instructions-Road_43: -6527178577341626907
+      Instructions-Road_44: -5959179901046415980
+      Instructions-Road_45: 8087075822306879113
+      Instructions-Road_46: 5446072599158391051
+      Instructions-Road_47: 5434354833827523986
+      Instructions-Road_48: 5013389158631814792
+      Instructions-Road_49: -509974862977712994
+      Instructions-Road_5: -4027301221570622830
+      Instructions-Road_50: -8793161021825687351
+      Instructions-Road_51: -6700890062790039267
+      Instructions-Road_52: 5072980654020929374
+      Instructions-Road_53: 6134469848585629993
+      Instructions-Road_54: -960841596139754920
+      Instructions-Road_55: -2399314072928503425
+      Instructions-Road_56: -7263637176850020735
+      Instructions-Road_57: -510570486971275905
+      Instructions-Road_58: 4015065473840720565
+      Instructions-Road_59: -7875486677770214590
+      Instructions-Road_6: 8138672028230667075
+      Instructions-Road_60: 5448729779534424358
+      Instructions-Road_61: -1666082054310358662
+      Instructions-Road_62: -1207891038438930656
+      Instructions-Road_63: 5816324319965987172
+      Instructions-Road_64: 1105687546025269195
+      Instructions-Road_65: 7220513780907712033
+      Instructions-Road_66: 5315468818569180359
+      Instructions-Road_67: -3727759538241649291
+      Instructions-Road_68: -5649755330999901880
+      Instructions-Road_69: 5665054260435666988
+      Instructions-Road_7: 9179819120942753512
+      Instructions-Road_70: -2627325523274933374
+      Instructions-Road_71: 3817391489831619004
+      Instructions-Road_72: -767263198413496898
+      Instructions-Road_73: 7019095971096102684
+      Instructions-Road_74: 3878474169180370183
+      Instructions-Road_75: 8861753812616841861
+      Instructions-Road_76: -6028075028591098458
+      Instructions-Road_77: 7182053436283678604
+      Instructions-Road_78: 2189593325224324882
+      Instructions-Road_79: -2793184123278067065
+      Instructions-Road_8: -5690056062723178066
+      Instructions-Road_80: 6458809340741799714
+      Instructions-Road_81: 4697497596677949856
+      Instructions-Road_82: 747976597070052857
+      Instructions-Road_83: -6301364668748742028
+      Instructions-Road_84: -5272478749198208442
+      Instructions-Road_85: 3106529054511621033
+      Instructions-Road_86: 7381620690049041534
+      Instructions-Road_87: -8645033309014863506
+      Instructions-Road_88: 8895446963480936294
+      Instructions-Road_89: -193796270458460835
+      Instructions-Road_9: -3118210988299599625
+      Instructions-Road_90: 8900211819733146984
+      Instructions-Road_91: 6961421532037897155
+      Instructions-Road_92: -3929566534249204657
+      Instructions-Road_93: -5127595459267294887
+      Instructions-Road_94: 5784089822366583290
+      Instructions-Road_95: -1824881148509277458
+      Instructions-Road_96: 6177941366167447036
+      Instructions-Road_97: -1608577224348279432
+      Instructions-Road_98: 7621001967422394073
+      Instructions-Road_99: 3184500996068088758
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
