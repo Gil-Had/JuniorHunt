@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      loser-clothes_0: -8141770168516700860
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

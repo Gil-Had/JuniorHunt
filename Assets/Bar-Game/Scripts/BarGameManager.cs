@@ -25,7 +25,7 @@ public class BarGameManager : MonoBehaviour
     [Header("UI Elements")]
     public CanvasGroup loserCanvasGroup;
     public GameObject retryButton;
-    public GameObject exitButton;
+ //   public GameObject exitButton;
 
     [Header("Audio")]
     public AudioSource musicSource;
@@ -58,7 +58,7 @@ public class BarGameManager : MonoBehaviour
         }
 
         if (retryButton != null) retryButton.SetActive(false);
-        if (exitButton != null) exitButton.SetActive(false);
+   //     if (exitButton != null) exitButton.SetActive(false);
 
         if (musicSource != null && backgroundMusic != null)
         {
@@ -196,7 +196,7 @@ public class BarGameManager : MonoBehaviour
         yield return new WaitForSecondsRealtime(2f);
 
         if (retryButton != null) retryButton.SetActive(true);
-        if (exitButton != null) exitButton.SetActive(true);
+     //   if (exitButton != null) exitButton.SetActive(true);
 
         if (loserCanvasGroup != null)
         {
@@ -256,12 +256,12 @@ public class BarGameManager : MonoBehaviour
         SceneManager.LoadScene("main screen");
     }
 
-    public void ExitGame()
+/*    public void ExitGame()
     {
         PlayerPrefs.DeleteAll();
         Application.Quit();
 #if UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;
 #endif
-    }
+    }*/
 }

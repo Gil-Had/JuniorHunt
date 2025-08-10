@@ -22,7 +22,7 @@ public class clothesController : MonoBehaviour
     [Header("Fail UI")]
     public CanvasGroup loserCanvasGroup;
     public GameObject retryButton;
-    public GameObject exitButton;
+  //  public GameObject exitButton;
     public GameObject student;
 
     private bool alreadyFailed = false;
@@ -59,7 +59,7 @@ public class clothesController : MonoBehaviour
         }
 
         if (retryButton != null) retryButton.SetActive(false);
-        if (exitButton != null) exitButton.SetActive(false);
+      //  if (exitButton != null) exitButton.SetActive(false);
 
         if (musicSource != null && backgroundMusic != null)
         {
@@ -234,7 +234,7 @@ public class clothesController : MonoBehaviour
         yield return new WaitForSeconds(2f);
 
         if (retryButton != null) retryButton.SetActive(true);
-        if (exitButton != null) exitButton.SetActive(true);
+  //      if (exitButton != null) exitButton.SetActive(true);
 
         if (loserCanvasGroup != null)
         {
@@ -258,7 +258,7 @@ public class clothesController : MonoBehaviour
         SceneManager.LoadScene("main screen");
     }
 
-    public void ExitGame()
+ /*   public void ExitGame()
     {
         PlayerPrefs.DeleteAll();
         Application.Quit();
@@ -266,5 +266,5 @@ public class clothesController : MonoBehaviour
 #if UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;
 #endif
-    }
+    }*/
 }

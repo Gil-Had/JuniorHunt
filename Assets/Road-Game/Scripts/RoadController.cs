@@ -26,7 +26,7 @@ public class RoadController : MonoBehaviour
     private Vector3 studentTargetPos;
 
     public GameObject retryButton;
-    public GameObject exitButton;
+//    public GameObject exitButton;
 
     private bool isDrivingToDestination = false;
 
@@ -197,7 +197,7 @@ public class RoadController : MonoBehaviour
         yield return new WaitForSeconds(2f);
 
         if (retryButton != null) retryButton.SetActive(true);
-        if (exitButton != null) exitButton.SetActive(true);
+  //      if (exitButton != null) exitButton.SetActive(true);
 
         if (loserCanvasGroup != null)
         {
@@ -260,7 +260,7 @@ public class RoadController : MonoBehaviour
         SceneManager.LoadScene("main screen");
     }
 
-    public void ExitGame()
+ /*   public void ExitGame()
     {
         PlayerPrefs.DeleteAll();
         Application.Quit();
@@ -268,7 +268,7 @@ public class RoadController : MonoBehaviour
 #if UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;
 #endif
-    }
+    }*/
 
     void ReturnToMainMenu()
     {

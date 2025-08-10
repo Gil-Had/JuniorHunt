@@ -10,7 +10,7 @@ public class WinManager : MonoBehaviour
     public TextMeshProUGUI emailText;
 
     public GameObject retryButton;
-    public GameObject exitButton;
+  //  public GameObject exitButton;
     public CanvasGroup buttonCanvasGroup;
 
     public AudioSource audioSource;
@@ -29,7 +29,7 @@ public class WinManager : MonoBehaviour
         emailCanvas.gameObject.SetActive(false);
 
         retryButton.SetActive(false);
-        exitButton.SetActive(false);
+     //   exitButton.SetActive(false);
 
         if (buttonCanvasGroup != null)
         {
@@ -87,7 +87,7 @@ public class WinManager : MonoBehaviour
         yield return new WaitForSeconds(3f);
 
         retryButton.SetActive(true);
-        exitButton.SetActive(true);
+      //  exitButton.SetActive(true);
 
         if (buttonCanvasGroup != null)
         {
@@ -123,7 +123,7 @@ public class WinManager : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
-    public void OnExit()
+ /*   public void OnExit()
     {
         PlayerPrefs.DeleteAll();
         Application.Quit();
@@ -131,5 +131,5 @@ public class WinManager : MonoBehaviour
 #if UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;
 #endif
-    }
+    }*/
 }

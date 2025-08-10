@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      clothes-icon4_0: 2542633539257524125
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

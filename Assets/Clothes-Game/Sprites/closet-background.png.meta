@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      closet-background_0: 7704607315927759090
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
