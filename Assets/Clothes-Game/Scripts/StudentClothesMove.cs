@@ -23,7 +23,7 @@ public class StudentClothesMove : MonoBehaviour
             return;
         }
 
-        if (Input.GetKey("right"))
+        if (Input.GetKey(KeyCode.RightArrow) || Input.GetKey(KeyCode.D))
         {
             isMoving = true;
             if (tr.position.x < 8)
@@ -31,7 +31,7 @@ public class StudentClothesMove : MonoBehaviour
                 tr.position += Vector3.right * speed * Time.deltaTime;
             }
         }
-        else if (Input.GetKey("left"))
+        else if (Input.GetKey(KeyCode.LeftArrow) || Input.GetKey(KeyCode.A))
         {
             isMoving = true;
             if (tr.position.x > -8)

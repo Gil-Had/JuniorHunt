@@ -47,7 +47,7 @@ public class StudentCarController : MonoBehaviour
             return;
         }
 
-        if (Input.GetKeyDown(KeyCode.UpArrow))
+        if (Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.W))
         {
             if (currentLaneIndex > 0)
             {
@@ -56,7 +56,7 @@ public class StudentCarController : MonoBehaviour
                 PlayLaneSwitchSound();
             }
         }
-        else if (Input.GetKeyDown(KeyCode.DownArrow))
+        else if (Input.GetKeyDown(KeyCode.DownArrow) || Input.GetKeyDown(KeyCode.S))
         {
             if (currentLaneIndex < lanes.Length - 1)
             {
@@ -69,7 +69,13 @@ public class StudentCarController : MonoBehaviour
         Vector3 pos = transform.position;
         pos.y = Mathf.Lerp(transform.position.y, targetY, 0.08f);
 
-        float xInput = Input.GetAxis("Horizontal");
+        float xInput = Input.GetAxisRaw("Horizontal");
+        if (Mathf.Approximately(xInput, 0f))
+        {
+            if (Input.GetKey(KeyCode.A)) xInput = -1f;
+            else if (Input.GetKey(KeyCode.D)) xInput = 1f;
+        }
+
         pos += Vector3.right * xInput * xMoveSpeed * Time.deltaTime;
         pos.x = Mathf.Clamp(pos.x, minX, maxX);
 
@@ -79,9 +85,7 @@ public class StudentCarController : MonoBehaviour
     private void PlayLaneSwitchSound()
     {
         if (audioSource != null && laneSwitchSound != null)
-        {
             audioSource.PlayOneShot(laneSwitchSound);
-        }
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
