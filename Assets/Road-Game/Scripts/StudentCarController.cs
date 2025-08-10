@@ -6,6 +6,8 @@ public class StudentCarController : MonoBehaviour
     public Transform[] lanes;
 
     public float xMoveSpeed = 5f;
+    public float minX = -8f;
+    public float maxX = 8f;
 
     public AudioSource audioSource;
     public AudioClip laneSwitchSound;
@@ -30,11 +32,18 @@ public class StudentCarController : MonoBehaviour
 
     void Update()
     {
+        if (InstructionsManager.IsPaused)
+            return;
+
         if (isEntering)
         {
-            transform.position = Vector3.MoveTowards(transform.position, new Vector3(targetX, transform.position.y, 0), entrySpeed * Time.deltaTime);
-            if (transform.position.x >= targetX)
+            Vector3 nextPos = Vector3.MoveTowards(transform.position, new Vector3(targetX, transform.position.y, 0), entrySpeed * Time.deltaTime);
+            nextPos.x = Mathf.Clamp(nextPos.x, minX, maxX);
+            transform.position = nextPos;
+
+            if (transform.position.x >= targetX - 0.001f)
                 isEntering = false;
+
             return;
         }
 
@@ -59,10 +68,12 @@ public class StudentCarController : MonoBehaviour
 
         Vector3 pos = transform.position;
         pos.y = Mathf.Lerp(transform.position.y, targetY, 0.08f);
-        transform.position = pos;
 
         float xInput = Input.GetAxis("Horizontal");
-        transform.Translate(Vector2.right * xInput * xMoveSpeed * Time.deltaTime);
+        pos += Vector3.right * xInput * xMoveSpeed * Time.deltaTime;
+        pos.x = Mathf.Clamp(pos.x, minX, maxX);
+
+        transform.position = pos;
     }
 
     private void PlayLaneSwitchSound()
