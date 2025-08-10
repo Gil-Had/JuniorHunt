@@ -534,6 +534,7 @@ MonoBehaviour:
   confirmButton: {fileID: 8382789144548372576}
   infoButton: {fileID: 57381809823941017}
   gameLogicRoot: {fileID: 469906255}
+  buttonClickSound: {fileID: 669343300}
 --- !u!114 &669343302
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -551,6 +552,7 @@ MonoBehaviour:
   closeSettingsButton: {fileID: 288281104}
   settingsDifficultySelector: {fileID: 0}
   settingsMusicToggle: {fileID: 0}
+  buttonClickSound: {fileID: 669343300}
 --- !u!1001 &694096744
 PrefabInstance:
   m_ObjectHideFlags: 0

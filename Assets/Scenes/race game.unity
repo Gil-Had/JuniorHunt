@@ -1640,6 +1640,7 @@ MonoBehaviour:
   confirmButton: {fileID: 140998666}
   infoButton: {fileID: 1904466240}
   gameLogicRoot: {fileID: 396990596}
+  buttonClickSound: {fileID: 2015031013}
 --- !u!114 &2015031015
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1657,6 +1658,7 @@ MonoBehaviour:
   closeSettingsButton: {fileID: 2050076339}
   settingsDifficultySelector: {fileID: 0}
   settingsMusicToggle: {fileID: 0}
+  buttonClickSound: {fileID: 2015031013}
 --- !u!114 &2050076339 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3663579673899258674, guid: f3372e469f234cd47a765408e8ad0d31, type: 3}

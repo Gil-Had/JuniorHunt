@@ -29,9 +29,7 @@ public class NameManager : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))
         {
-            if (clickSoundPlayer != null)
-                clickSoundPlayer.PlayClickSound();
-
+            clickSoundPlayer.PlayClickSound();
             OnConfirmClick();
         }
     }

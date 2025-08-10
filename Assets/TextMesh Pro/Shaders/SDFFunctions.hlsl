@@ -121,7 +121,8 @@ void ScreenSpaceRatio_float(float2 UV, float TextureSize, bool Filter, out float
 void ComputeSDF_float(float SSR, float SD, float SDR, float isoPerimeter, float softness, out float outAlpha)
 {
 	softness *= SSR * SDR;
-	float d = (SD - 0.5) * SDR;																				// Signed distance to edge, in Texture space
+	float d = (SD - 0.5) * SDR;																				// Signed distance to edge, in Texture 
+	
 	outAlpha = saturate((d * 2.0 * SSR + 0.5 + isoPerimeter * SDR * SSR + softness * 0.5) / (1.0 + softness));	// Screen pixel coverage (alpha)
 }
 

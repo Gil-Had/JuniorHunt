@@ -1145,6 +1145,7 @@ MonoBehaviour:
   closeSettingsButton: {fileID: 1661870269}
   settingsDifficultySelector: {fileID: 880766714}
   settingsMusicToggle: {fileID: 1689553588}
+  buttonClickSound: {fileID: 1986567799}
 --- !u!114 &1986567801
 MonoBehaviour:
   m_ObjectHideFlags: 0

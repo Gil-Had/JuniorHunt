@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.EventSystems; 
 
 public class SettingsManager : MonoBehaviour
 {
@@ -11,14 +12,26 @@ public class SettingsManager : MonoBehaviour
     public DifficultySelector settingsDifficultySelector;
     public MusicToggleSwitch settingsMusicToggle;
 
+    [Header("Audio")]
+    public GlobalButtonClickSound buttonClickSound;
+
     private bool isSettingsOpen = false;
 
     void Start()
     {
         HideSettingsImmediately();
 
-        openSettingsButton.onClick.AddListener(ShowSettings);
-        closeSettingsButton.onClick.AddListener(HideSettings);
+        openSettingsButton.onClick.AddListener(() => { PlayClick(); ShowSettings(); });
+        closeSettingsButton.onClick.AddListener(() => { PlayClick(); HideSettings(); });
+    }
+
+    void Update()
+    {
+        if (isSettingsOpen && Input.GetKeyDown(KeyCode.Escape))
+        {
+            PlayClick();
+            HideSettings();
+        }
     }
 
     public void ShowSettings()
@@ -33,6 +46,9 @@ public class SettingsManager : MonoBehaviour
             settingsMusicToggle.SyncFromPrefs();
 
         Time.timeScale = 0f;
+
+        if (EventSystem.current != null)
+            EventSystem.current.SetSelectedGameObject(null);
 
         settingsGroup.alpha = 1;
         settingsGroup.blocksRaycasts = true;
@@ -66,5 +82,11 @@ public class SettingsManager : MonoBehaviour
         settingsGroup.interactable = false;
 
         openSettingsButton.gameObject.SetActive(true);
+    }
+
+    private void PlayClick()
+    {
+        if (buttonClickSound != null)
+            buttonClickSound.PlayClickSound();
     }
 }

@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.EventSystems; 
 
 [DefaultExecutionOrder(-10000)]
 public class InstructionsManager : MonoBehaviour
@@ -11,13 +12,14 @@ public class InstructionsManager : MonoBehaviour
     public Button infoButton;
     public GameObject gameLogicRoot;
 
+    public GlobalButtonClickSound buttonClickSound;
+
     private bool hasConfirmedOnce = false;
 
     void Awake()
     {
         IsPaused = true;
         Time.timeScale = 0f;
-
         if (gameLogicRoot != null)
             gameLogicRoot.SetActive(false);
     }
@@ -30,10 +32,21 @@ public class InstructionsManager : MonoBehaviour
             infoButton.gameObject.SetActive(false);
 
         if (confirmButton != null)
-            confirmButton.onClick.AddListener(OnConfirm);
+            confirmButton.onClick.AddListener(() => { PlayClick(); OnConfirm(); });
 
         if (infoButton != null)
             infoButton.onClick.AddListener(OnInfo);
+    }
+
+    void Update()
+    {
+        if (!IsPaused) return;
+
+        if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))
+        {
+            PlayClick();
+            OnConfirm();
+        }
     }
 
     void OnConfirm()
@@ -43,7 +56,6 @@ public class InstructionsManager : MonoBehaviour
             hasConfirmedOnce = true;
             gameLogicRoot.SetActive(true);
         }
-
         HideInstructions();
     }
 
@@ -56,6 +68,9 @@ public class InstructionsManager : MonoBehaviour
     {
         IsPaused = true;
         Time.timeScale = 0f;
+
+        if (EventSystem.current != null)
+            EventSystem.current.SetSelectedGameObject(null);
 
         if (instructionsGroup != null)
         {
@@ -88,6 +103,12 @@ public class InstructionsManager : MonoBehaviour
 
         if (infoButton != null)
             infoButton.gameObject.SetActive(true);
+    }
+
+    void PlayClick()
+    {
+        if (buttonClickSound != null)
+            buttonClickSound.PlayClickSound();
     }
 
     void OnDisable()
